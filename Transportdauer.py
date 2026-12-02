@@ -23,7 +23,7 @@ def get_connection():
         "SERVER=tcp:sc-db-server1.database.windows.net,1433;"
         "DATABASE=supplychain;"
         "UID=rse;"
-        f"PWD={os.environ['COOLCHAIN_DB_PASSWORD']};"
+        "PWD=Pa$$w0rd;"
         "Encrypt=yes;"
         "TrustServerCertificate=yes;"
         "Connection Timeout=30;"
