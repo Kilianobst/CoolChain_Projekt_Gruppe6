@@ -1,10 +1,11 @@
-###
+#########################################################################################
 # Datei: Temperatur.py
 # Beschreibung: Modul zur Überprüfung der Kühltemperaturen in allen durchlaufenen Stationen.
 # Funktion:
 # Liest für jeden Aufenthaltszeitraum (zwischen 'in' und 'out') die
 # 15-Minuten-Sensordaten aus dbo.tempdata aus und prüft, ob alle Werte im
 # zulässigen Bereich von +2,0 °C bis +4,0 °C liegen.
+#########################################################################################
 
 import DB_Zugriff_V1_0 as db
 
