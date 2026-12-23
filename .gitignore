@@ -1,0 +1,11 @@
+# Automatisch erzeugte Python-Dateien
+__pycache__/
+*.pyc
+*.pyo
+
+# Generierte Doxygen-Dokumentation
+/Dateien_Phase_2_1/Dokumentation/
+
+# Lokale Umgebungsvariablen
+.env
+.env.local
