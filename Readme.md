@@ -30,9 +30,9 @@ Die Projektorganisation erfolgte agil nach **SCRUM** über Trello.
 
 | Name | Rolle | Verantwortungsbereich |
 | :--- | :--- | :--- |
-| *[Name eintragen]* | Product Owner | Anforderungen, Backlog-Pflege, Abgleich mit Vorgaben |
-| *[Name eintragen]* | SCRUM Master | Prozess, Trello-Board, Koordination & Kommunikation mit Lehrkraft |
-| *[Name eintragen]* | Developer | Entwicklung, Testing, Dokumentation |
+| *Kai Meiners* | Product Owner | Anforderungen, Backlog-Pflege, Abgleich mit Vorgaben |
+| *Kilian Obst* | SCRUM Master | Prozess, Trello-Board, Koordination & Kommunikation mit Lehrkraft |
+| *Simon Tegeler* | Developer | Entwicklung, Testing, Dokumentation |
 
 * **Projektmanagement-Tool:** Trello *(Zugriff für Lehrkraft freigegeben: `stefan.rosemann@bztg-oldenburg.de`)*
 * **Repository-Link:** `https://github.com/Kilianobst/CoolChain_Projekt_Gruppe6`
@@ -140,4 +140,4 @@ Der gesamte Quellcode ist durchgängig im **Doxygen-Format** (`"""! @brief ... @
 
 ## 7. Lizenz / Hinweis
 
-Dieses Projekt wurde im Rahmen der Ausbildung / Weiterbildung am **BZTG Oldenburg** (ETS Python – IoT-Kühlkettenüberwachung V1.2) erstellt.
+Dieses Projekt wurde im Rahmen der Weiterbildung zum staatlich geprüften Techniker am **BZTG Oldenburg** (ETS Python – IoT-Kühlkettenüberwachung V1.2) erstellt.
