@@ -352,7 +352,7 @@ def pruefe_transportdauer(bewegungen):
 # Temperaturüberwachung der Kühlstationen
 # ==============================================================================
 
-def pruefe_temperatur(bewegungen, stationen):
+def pruefe_temperatur(bewegungen, stationen, temperaturverlauf=None):
     """! @brief Prüft die 15-Minuten-Temperaturdaten je Station auf +2 °C bis +4 °C.
     @param bewegungen Chronologisch sortierte Bewegungs-Dictionaries.
     @param stationen Dictionary mit Stationsstammdaten.
@@ -382,8 +382,26 @@ def pruefe_temperatur(bewegungen, stationen):
         messwerte = db.hole_temperaturdaten(sid, startzeit, endzeit)
         station_name = stationen.get(sid, {}).get("name", f"Station {sid}")
 
+        if not messwerte:
+            meldungen.append({
+                "kriterium": "Temperatur",
+                "fehler": False,
+                "beschreibung": (
+                    f"Temperatur nicht pruefbar bei {station_name}: "
+                    "Keine Temperaturmesswerte vorhanden."
+                )
+            })
+            continue
+
         for wert in messwerte:
             temp = wert["temperatur"]
+            if temperaturverlauf is not None:
+                temperaturverlauf.append({
+                    "zeitstempel": wert["zeitstempel"],
+                    "temperatur": float(temp),
+                    "station": station_name,
+                    "station_id": sid,
+                })
             if temp < TEMP_MIN or temp > TEMP_MAX:
                 zeit_str = wert["zeitstempel"].strftime("%d.%m.%Y %H:%M")
                 meldungen.append({
@@ -416,6 +434,7 @@ def verarbeite_transport(transport_id, company_id, stationen, api_key=""):
         "anzahl_buchungen": 0,
         "dauer_text": None,
         "pruefungen": [],
+        "temperaturverlauf": [],
     }
 
     try:
@@ -440,7 +459,7 @@ def verarbeite_transport(transport_id, company_id, stationen, api_key=""):
         pruef_bloecke = [
             ("Stimmigkeit", lambda: pruefe_stimmigkeit(bewegungen, stationen)),
             ("Übergabezeit (max. 10 Min.)", lambda: pruefe_ungekuehlte_uebergaenge(bewegungen, stationen, api_key=api_key)),
-            ("Temperatur (2–4 °C)", lambda: pruefe_temperatur(bewegungen, stationen)),
+            ("Temperatur (2–4 °C)", lambda: pruefe_temperatur(bewegungen, stationen, ergebnis["temperaturverlauf"])),
         ]
 
         for titel, funktion in pruef_bloecke:
