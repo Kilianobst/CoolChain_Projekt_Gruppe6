@@ -168,7 +168,6 @@ folgende Komponenten benötigt:
 - Microsoft ODBC Driver 17 oder 18 for SQL Server
 - Internetverbindung
 - Berechtigter Zugriff auf die SQL-Datenbank
-- Gültiger API-Schlüssel für die Wetterdatenabfrage
 - Optional: API-Schlüssel für die Wetterdatenabfrage (Visual Crossing)
 
 Die benötigten Python-Bibliotheken können mit folgendem Befehl installiert werden:
