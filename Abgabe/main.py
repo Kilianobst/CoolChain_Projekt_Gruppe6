@@ -529,9 +529,9 @@ class CoolChainApp(ctk.CTk):
             padx=14, pady=(0, 14)
         )
 
-        bericht_tab = self.detail_tabs.add("Pruefbericht")
+        bericht_tab = self.detail_tabs.add("Prüfbericht")
         self.diagramm_frame = self.detail_tabs.add("Temperaturverlauf")
-        self.detail_tabs.set("Pruefbericht")
+        self.detail_tabs.set("Prüfbericht")
 
         bericht_tab.grid_columnconfigure(0, weight=1)
         bericht_tab.grid_rowconfigure(0, weight=1)
@@ -542,7 +542,7 @@ class CoolChainApp(ctk.CTk):
 
         ctk.CTkLabel(
             self.diagramm_frame,
-            text="Bitte eine Lieferung auswaehlen."
+            text="Bitte eine Lieferung auswählen."
         ).pack(pady=30)
         self.detail_scroll.grid(row=0, column=0, sticky="nsew")
         self.detail_scroll.grid_columnconfigure(0, weight=1)
@@ -912,7 +912,7 @@ class CoolChainApp(ctk.CTk):
 
         ctk.CTkLabel(
             self.diagramm_frame,
-            text="Bitte eine Lieferung auswaehlen."
+            text="Bitte eine Lieferung auswählen."
         ).pack(pady=30)
 
     def _zeige_platzhalter_details(self, ueberschrift, beschreibung, ist_fehler=False):
@@ -987,7 +987,7 @@ class CoolChainApp(ctk.CTk):
         ax.set_facecolor("#292929")
 
         ax.axhspan(2, 4, color="#2ecc71",
-                   alpha=0.18, label="Sollbereich 2-4 C")
+                   alpha=0.18, label="Sollbereich 2-4 °C")
         ax.axhline(2, color="#2ecc71", linestyle="--")
         ax.axhline(4, color="#2ecc71", linestyle="--")
         ax.axhline(0, color="#60baff", linestyle=":",
