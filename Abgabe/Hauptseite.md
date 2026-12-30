@@ -152,6 +152,8 @@ Fehlersuche und Erweiterung des Programms.
 | Pycryptodome | AES-CBC-Entschlüsselung |
 | Requests | Kommunikation mit der Wetter-API |
 | Visual Crossing | Bereitstellung historischer Wetterdaten |
+| CustomTkinter | Grafische Benutzeroberfläche (Desktop-App) |
+| Matplotlib | Darstellung der Temperaturverläufe als Diagramm |
 | Visual Studio Code | Entwicklungsumgebung |
 | Git | Versionsverwaltung |
 | GitHub | Gemeinsame Projektentwicklung |
@@ -167,25 +169,26 @@ folgende Komponenten benötigt:
 - Internetverbindung
 - Berechtigter Zugriff auf die SQL-Datenbank
 - Gültiger API-Schlüssel für die Wetterdatenabfrage
+- Optional: API-Schlüssel für die Wetterdatenabfrage (Visual Crossing)
 
-Die benötigten Python-Bibliotheken können mit
-folgendem Befehl installiert werden:
+Die benötigten Python-Bibliotheken können mit folgendem Befehl installiert werden:
 
-    py -m pip install pyodbc pycryptodome requests
+    py -m pip install pyodbc pycryptodome requests customtkinter matplotlib
 
 ## 10. Bedienung des Programms
 
-Das Hauptprogramm ermöglicht die Überprüfung
-einzelner oder mehrerer Transporte.
+Nach dem Start verbindet sich die grafische Oberfläche automatisch
+mit der Datenbank. Transport-IDs lassen sich direkt eingeben oder
+über **„ID wählen…“** aussuchen; zusätzlich stehen Sammelprüfungen
+für die 20 Referenz-IDs und alle Datenbank-IDs zur Verfügung.
 
-Hierzu werden die entsprechenden Transport-IDs
-ausgewählt beziehungsweise eingegeben.
+Ein Visual-Crossing-API-Key kann optional ergänzt werden.
 
-Die Anwendung verarbeitet die Transportinformationen
-und stellt die Ergebnisse der einzelnen Prüfungen dar.
-
-Fehler, Grenzwertüberschreitungen und besondere
-Transportzustände werden entsprechend gekennzeichnet.
+Links zeigt die farblich markierte Übersichtstabelle alle Ergebnisse
+samt Filter (**Alle / Fehler / OK / Sonstige**). Rechts bieten die
+Tabs **„Prüfbericht“** und **„Temperaturverlauf“** alle Details sowie
+das Diagramm. Oben rechts lässt sich zwischen **Dark** und **Light**
+wechseln.
 
 ## 11. Test und Qualitätssicherung
 
