@@ -1,3 +1,21 @@
+# ============================================================
+# Projekt: IoT-Kühlkettenüberwachung - Gruppe 6
+# Schule:  BZTG Oldenburg
+# Klasse:  ETS25
+#
+# Autoren:
+#   Kilian Obst
+#   Kai Meiners
+#   Simon Tegeler
+#
+# Version: 3.0
+# Stand:   30.12.2026
+#
+# Beschreibung:
+# Hauptprogramm zur Überprüfung und Visualisierung
+# der Kühlkette von Transportlieferungen.
+# ============================================================
+
 """!
 @file main.py
 @brief Grafische Benutzeroberfläche (CustomTkinter) für die IoT-Kühlkettenüberwachung.
