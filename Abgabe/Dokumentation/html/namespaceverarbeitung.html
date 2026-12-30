@@ -3,12 +3,11 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>CoolChain - Gruppe 6: verarbeitung-Namensbereichsreferenz</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="jquery.js"></script>
-<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">CoolChain - Gruppe 6
+   <div id="projectname">CoolChain - Gruppe 6<span id="projectnumber">&#160;3.0</span>
    </div>
    <div id="projectbrief">IoT-Kühlkettenüberwachung - BZTG</div>
   </td>
@@ -35,22 +34,47 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Erzeugt von Doxygen 1.14.0 -->
+<!-- Erzeugt von Doxygen 1.18.0 -->
 <script type="text/javascript">
-var searchBox = new SearchBox("searchBox", "search/",'.html');
+let searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-$(function() { codefold.init(); });
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-$(function() {
-  initMenu('',true,false,'search.php','Suchen',true);
-  $(function() { init_search(); });
-});
-</script>
-<div id="main-nav"></div>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Suchen" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -58,20 +82,16 @@ $(function() {
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" style="-moz-user-select:none;" 
-       class="ui-resizable-handle">
+  <div id="splitbar" class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-$(function(){initNavTree('namespaceverarbeitung.html','',''); });
+document.addEventListener('DOMContentLoaded',() => { initNavTree('namespaceverarbeitung.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow"
-     onmouseover="return searchBox.OnSearchSelectShow()"
-     onmouseout="return searchBox.OnSearchSelectHide()"
-     onkeydown="return searchBox.OnSearchSelectKey(event)">
+<div id="MSearchSelectWindow">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -95,43 +115,43 @@ $(function(){initNavTree('namespaceverarbeitung.html','',''); });
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Funktionen</h2></td></tr>
-<tr class="memitem:a2913593cc373dffe398dba6bdf40ca17" id="r_a2913593cc373dffe398dba6bdf40ca17"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2913593cc373dffe398dba6bdf40ca17">initialisiere_stammdaten</a> (hersteller=<a class="el" href="#ae265c1cd5cd30a9e22855fca4961346b">HERSTELLER_STANDARD</a>)</td></tr>
-<tr class="memdesc:a2913593cc373dffe398dba6bdf40ca17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lädt Hersteller-ID und Stationsstammdaten über <a class="el" href="namespacedb__zugriff.html">db_zugriff</a>.  <br /></td></tr>
-<tr class="memitem:a2f554b534e1ca7d6afd825bbd0c35870" id="r_a2f554b534e1ca7d6afd825bbd0c35870"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f554b534e1ca7d6afd825bbd0c35870">hole_datenbank_transport_ids</a> (company_id)</td></tr>
-<tr class="memdesc:a2f554b534e1ca7d6afd825bbd0c35870"><td class="mdescLeft">&#160;</td><td class="mdescRight">Liefert alle in der Datenbank hinterlegten Transport-IDs einer Firma.  <br /></td></tr>
-<tr class="memitem:ad504b2401cd11e26c65fe949d1a1ad13" id="r_ad504b2401cd11e26c65fe949d1a1ad13"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad504b2401cd11e26c65fe949d1a1ad13">_bereinige_bewegungen</a> (bewegungen, stationen)</td></tr>
-<tr class="memdesc:ad504b2401cd11e26c65fe949d1a1ad13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bereinigt Richtungsangaben, prüft Datentypen und sortiert chronologisch.  <br /></td></tr>
-<tr class="memitem:a5b1c26c6ac72c03a059272a3d40eee0b" id="r_a5b1c26c6ac72c03a059272a3d40eee0b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b1c26c6ac72c03a059272a3d40eee0b">formatiere_dauer</a> (dauer)</td></tr>
-<tr class="memdesc:a5b1c26c6ac72c03a059272a3d40eee0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Formatiert eine Zeitdauer lesbar in Stunden, Minuten und Sekunden.  <br /></td></tr>
-<tr class="memitem:ae790f623cb15683eb01d8e5e53601369" id="r_ae790f623cb15683eb01d8e5e53601369"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae790f623cb15683eb01d8e5e53601369">_fuege_meldung_hinzu</a> (meldungen, kriterium, text, ist_fehler=True)</td></tr>
-<tr class="memdesc:ae790f623cb15683eb01d8e5e53601369"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fügt eine Meldung hinzu, sofern sie noch nicht in der Liste steht.  <br /></td></tr>
-<tr class="memitem:a40ad0ad04d04361613b4a6da70467fb6" id="r_a40ad0ad04d04361613b4a6da70467fb6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a40ad0ad04d04361613b4a6da70467fb6">pruefe_stimmigkeit</a> (bewegungen, stationen)</td></tr>
-<tr class="memdesc:a40ad0ad04d04361613b4a6da70467fb6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prüft die Bewegungsdaten eines Transports auf logische und zeitliche Konsistenz.  <br /></td></tr>
-<tr class="memitem:ab139329c2ea484382d7fc617eebe3e10" id="r_ab139329c2ea484382d7fc617eebe3e10"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab139329c2ea484382d7fc617eebe3e10">hole_aussentemperatur</a> (plz, zeitstempel, api_key=&quot;&quot;)</td></tr>
-<tr class="memdesc:ab139329c2ea484382d7fc617eebe3e10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ermittelt die historische Außentemperatur über die Visual-Crossing-API.  <br /></td></tr>
-<tr class="memitem:aa154e6522d794b3e5ab661555e5d33d2" id="r_aa154e6522d794b3e5ab661555e5d33d2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa154e6522d794b3e5ab661555e5d33d2">pruefe_ungekuehlte_uebergaenge</a> (bewegungen, stationen, api_key=&quot;&quot;)</td></tr>
-<tr class="memdesc:aa154e6522d794b3e5ab661555e5d33d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Überprüft, ob ungekühlte Übergabezeiten zwischen Stationen maximal 10 Minuten betragen.  <br /></td></tr>
-<tr class="memitem:afdd3a9d236842ec5f71c05676997cb46" id="r_afdd3a9d236842ec5f71c05676997cb46"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afdd3a9d236842ec5f71c05676997cb46">pruefe_transportdauer</a> (bewegungen)</td></tr>
-<tr class="memdesc:afdd3a9d236842ec5f71c05676997cb46"><td class="mdescLeft">&#160;</td><td class="mdescRight">Überprüft, ob die Gesamttransportdauer 48 Stunden nicht überschreitet.  <br /></td></tr>
-<tr class="memitem:abcdaff3a3dc8e59d9a30eb1cae284f3a" id="r_abcdaff3a3dc8e59d9a30eb1cae284f3a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abcdaff3a3dc8e59d9a30eb1cae284f3a">pruefe_temperatur</a> (bewegungen, stationen, temperaturverlauf=None)</td></tr>
-<tr class="memdesc:abcdaff3a3dc8e59d9a30eb1cae284f3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prüft die 15-Minuten-Temperaturdaten je Station auf +2 °C bis +4 °C.  <br /></td></tr>
-<tr class="memitem:a2d2ce05dfebd7f76d05e5a5325eae94e" id="r_a2d2ce05dfebd7f76d05e5a5325eae94e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2d2ce05dfebd7f76d05e5a5325eae94e">verarbeite_transport</a> (transport_id, company_id, stationen, api_key=&quot;&quot;)</td></tr>
-<tr class="memdesc:a2d2ce05dfebd7f76d05e5a5325eae94e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Führt Datenabruf und alle Kühlkettenprüfungen für eine Transport-ID durch.  <br /></td></tr>
-<tr class="memitem:ab05dc8db5711305bcf3bdc9c7607e8f2" id="r_ab05dc8db5711305bcf3bdc9c7607e8f2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab05dc8db5711305bcf3bdc9c7607e8f2">verarbeite_transportliste</a> (transport_ids, company_id, stationen, api_key=&quot;&quot;)</td></tr>
-<tr class="memdesc:ab05dc8db5711305bcf3bdc9c7607e8f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prüft mehrere Transport-IDs und gibt Ergebnisse samt Statistik zurück.  <br /></td></tr>
+<tr class="memitem:a9c144939f65625997da5dd5d07818cef" id="r_a9c144939f65625997da5dd5d07818cef"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a9c144939f65625997da5dd5d07818cef">initialisiere_stammdaten</a> (hersteller=<a class="el" href="#ae265c1cd5cd30a9e22855fca4961346b">HERSTELLER_STANDARD</a>)</td></tr>
+<tr class="memdesc:a9c144939f65625997da5dd5d07818cef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lädt Hersteller-ID und Stationsstammdaten über <a class="el" href="namespacedb__zugriff.html">db_zugriff</a>.  <br /></td></tr>
+<tr class="memitem:adbec30457894eb4d8839d366f97dc2bc" id="r_adbec30457894eb4d8839d366f97dc2bc"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#adbec30457894eb4d8839d366f97dc2bc">hole_datenbank_transport_ids</a> (company_id)</td></tr>
+<tr class="memdesc:adbec30457894eb4d8839d366f97dc2bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Liefert alle in der Datenbank hinterlegten Transport-IDs einer Firma.  <br /></td></tr>
+<tr class="memitem:a468193fe116a767583c2f70a622148d7" id="r_a468193fe116a767583c2f70a622148d7"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a468193fe116a767583c2f70a622148d7">_bereinige_bewegungen</a> (bewegungen, stationen)</td></tr>
+<tr class="memdesc:a468193fe116a767583c2f70a622148d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bereinigt Richtungsangaben, prüft Datentypen und sortiert chronologisch.  <br /></td></tr>
+<tr class="memitem:a0c310384d621e8eb5bc3a950323d107f" id="r_a0c310384d621e8eb5bc3a950323d107f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a0c310384d621e8eb5bc3a950323d107f">formatiere_dauer</a> (dauer)</td></tr>
+<tr class="memdesc:a0c310384d621e8eb5bc3a950323d107f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Formatiert eine Zeitdauer lesbar in Stunden, Minuten und Sekunden.  <br /></td></tr>
+<tr class="memitem:a8ebb42b8246ef680566096d3f5047158" id="r_a8ebb42b8246ef680566096d3f5047158"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a8ebb42b8246ef680566096d3f5047158">_fuege_meldung_hinzu</a> (meldungen, kriterium, text, ist_fehler=True)</td></tr>
+<tr class="memdesc:a8ebb42b8246ef680566096d3f5047158"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fügt eine Meldung hinzu, sofern sie noch nicht in der Liste steht.  <br /></td></tr>
+<tr class="memitem:a5d6a8bd85fd791e37de9604d51b26037" id="r_a5d6a8bd85fd791e37de9604d51b26037"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a5d6a8bd85fd791e37de9604d51b26037">pruefe_stimmigkeit</a> (bewegungen, stationen)</td></tr>
+<tr class="memdesc:a5d6a8bd85fd791e37de9604d51b26037"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prüft die Bewegungsdaten eines Transports auf logische und zeitliche Konsistenz.  <br /></td></tr>
+<tr class="memitem:ac4e89b0c188d79bbfef6af6b9a542d0d" id="r_ac4e89b0c188d79bbfef6af6b9a542d0d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac4e89b0c188d79bbfef6af6b9a542d0d">hole_aussentemperatur</a> (plz, zeitstempel, api_key=&quot;&quot;)</td></tr>
+<tr class="memdesc:ac4e89b0c188d79bbfef6af6b9a542d0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ermittelt die historische Außentemperatur über die Visual-Crossing-API.  <br /></td></tr>
+<tr class="memitem:a95c8782f48650466314f5e9e9b397014" id="r_a95c8782f48650466314f5e9e9b397014"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a95c8782f48650466314f5e9e9b397014">pruefe_ungekuehlte_uebergaenge</a> (bewegungen, stationen, api_key=&quot;&quot;)</td></tr>
+<tr class="memdesc:a95c8782f48650466314f5e9e9b397014"><td class="mdescLeft">&#160;</td><td class="mdescRight">Überprüft, ob ungekühlte Übergabezeiten zwischen Stationen maximal 10 Minuten betragen.  <br /></td></tr>
+<tr class="memitem:a2bb99422ceb228124bb7c83182202d91" id="r_a2bb99422ceb228124bb7c83182202d91"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2bb99422ceb228124bb7c83182202d91">pruefe_transportdauer</a> (bewegungen)</td></tr>
+<tr class="memdesc:a2bb99422ceb228124bb7c83182202d91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Überprüft, ob die Gesamttransportdauer 48 Stunden nicht überschreitet.  <br /></td></tr>
+<tr class="memitem:ad371f67a594dbb7e150606d40dfe0da0" id="r_ad371f67a594dbb7e150606d40dfe0da0"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ad371f67a594dbb7e150606d40dfe0da0">pruefe_temperatur</a> (bewegungen, stationen, temperaturverlauf=None)</td></tr>
+<tr class="memdesc:ad371f67a594dbb7e150606d40dfe0da0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prüft die 15-Minuten-Temperaturdaten je Station auf +2 °C bis +4 °C.  <br /></td></tr>
+<tr class="memitem:a27e82d50b5ebf19b3decc034662cc435" id="r_a27e82d50b5ebf19b3decc034662cc435"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a27e82d50b5ebf19b3decc034662cc435">verarbeite_transport</a> (transport_id, company_id, stationen, api_key=&quot;&quot;)</td></tr>
+<tr class="memdesc:a27e82d50b5ebf19b3decc034662cc435"><td class="mdescLeft">&#160;</td><td class="mdescRight">Führt Datenabruf und alle Kühlkettenprüfungen für eine Transport-ID durch.  <br /></td></tr>
+<tr class="memitem:a85742ea105b211a14cbb5c6ce1c49c87" id="r_a85742ea105b211a14cbb5c6ce1c49c87"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a85742ea105b211a14cbb5c6ce1c49c87">verarbeite_transportliste</a> (transport_ids, company_id, stationen, api_key=&quot;&quot;)</td></tr>
+<tr class="memdesc:a85742ea105b211a14cbb5c6ce1c49c87"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prüft mehrere Transport-IDs und gibt Ergebnisse samt Statistik zurück.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variablen</h2></td></tr>
-<tr class="memitem:ae265c1cd5cd30a9e22855fca4961346b" id="r_ae265c1cd5cd30a9e22855fca4961346b"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae265c1cd5cd30a9e22855fca4961346b">HERSTELLER_STANDARD</a> = &quot;Food Solution Hildesheim&quot;</td></tr>
-<tr class="memitem:a847004e1ad07610d5ffffee2a4a5ebf8" id="r_a847004e1ad07610d5ffffee2a4a5ebf8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a847004e1ad07610d5ffffee2a4a5ebf8">MAX_TRANSPORTDAUER</a> = timedelta(hours=48)</td></tr>
-<tr class="memitem:aa78acc248720fdb3816e2266f16ba686" id="r_aa78acc248720fdb3816e2266f16ba686"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa78acc248720fdb3816e2266f16ba686">MAX_UEBERGABE_MIN</a> = 10.0</td></tr>
-<tr class="memitem:afda43f3bb3e0989d76c350f658156460" id="r_afda43f3bb3e0989d76c350f658156460"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afda43f3bb3e0989d76c350f658156460">TEMP_MIN</a> = 2.0</td></tr>
-<tr class="memitem:a25368eb146bf45ca1b264e4aea3da9c4" id="r_a25368eb146bf45ca1b264e4aea3da9c4"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a25368eb146bf45ca1b264e4aea3da9c4">TEMP_MAX</a> = 4.0</td></tr>
-<tr class="memitem:a384ea41327dd19fcb18007e3db9d25a0" id="r_a384ea41327dd19fcb18007e3db9d25a0"><td class="memItemLeft" align="right" valign="top">dict&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a384ea41327dd19fcb18007e3db9d25a0">_wetter_cache</a> = {}</td></tr>
+<tr class="memitem:ae265c1cd5cd30a9e22855fca4961346b" id="r_ae265c1cd5cd30a9e22855fca4961346b"><td class="memItemLeft">str&#160;</td><td class="memItemRight"><a class="el" href="#ae265c1cd5cd30a9e22855fca4961346b">HERSTELLER_STANDARD</a> = &quot;Food Solution Hildesheim&quot;</td></tr>
+<tr class="memitem:a847004e1ad07610d5ffffee2a4a5ebf8" id="r_a847004e1ad07610d5ffffee2a4a5ebf8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a847004e1ad07610d5ffffee2a4a5ebf8">MAX_TRANSPORTDAUER</a> = timedelta(hours=48)</td></tr>
+<tr class="memitem:aa78acc248720fdb3816e2266f16ba686" id="r_aa78acc248720fdb3816e2266f16ba686"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#aa78acc248720fdb3816e2266f16ba686">MAX_UEBERGABE_MIN</a> = 10.0</td></tr>
+<tr class="memitem:afda43f3bb3e0989d76c350f658156460" id="r_afda43f3bb3e0989d76c350f658156460"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#afda43f3bb3e0989d76c350f658156460">TEMP_MIN</a> = 2.0</td></tr>
+<tr class="memitem:a25368eb146bf45ca1b264e4aea3da9c4" id="r_a25368eb146bf45ca1b264e4aea3da9c4"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="#a25368eb146bf45ca1b264e4aea3da9c4">TEMP_MAX</a> = 4.0</td></tr>
+<tr class="memitem:a384ea41327dd19fcb18007e3db9d25a0" id="r_a384ea41327dd19fcb18007e3db9d25a0"><td class="memItemLeft">dict&#160;</td><td class="memItemRight"><a class="el" href="#a384ea41327dd19fcb18007e3db9d25a0">_wetter_cache</a> = {}</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Dokumentation der Funktionen</h2>
-<a id="ad504b2401cd11e26c65fe949d1a1ad13" name="ad504b2401cd11e26c65fe949d1a1ad13"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad504b2401cd11e26c65fe949d1a1ad13">&#9670;&#160;</a></span>_bereinige_bewegungen()</h2>
+<a id="a468193fe116a767583c2f70a622148d7" name="a468193fe116a767583c2f70a622148d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a468193fe116a767583c2f70a622148d7">&#9670;&#160;</a></span>_bereinige_bewegungen()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -140,7 +160,7 @@ Variablen</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">verarbeitung._bereinige_bewegungen </td>
+          <td class="memname">_bereinige_bewegungen </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>bewegungen</em></span>, </td>
         </tr>
@@ -169,8 +189,8 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="ae790f623cb15683eb01d8e5e53601369" name="ae790f623cb15683eb01d8e5e53601369"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae790f623cb15683eb01d8e5e53601369">&#9670;&#160;</a></span>_fuege_meldung_hinzu()</h2>
+<a id="a8ebb42b8246ef680566096d3f5047158" name="a8ebb42b8246ef680566096d3f5047158"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ebb42b8246ef680566096d3f5047158">&#9670;&#160;</a></span>_fuege_meldung_hinzu()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -179,7 +199,7 @@ Variablen</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">verarbeitung._fuege_meldung_hinzu </td>
+          <td class="memname">_fuege_meldung_hinzu </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>meldungen</em></span>, </td>
         </tr>
@@ -219,14 +239,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="a5b1c26c6ac72c03a059272a3d40eee0b" name="a5b1c26c6ac72c03a059272a3d40eee0b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5b1c26c6ac72c03a059272a3d40eee0b">&#9670;&#160;</a></span>formatiere_dauer()</h2>
+<a id="a0c310384d621e8eb5bc3a950323d107f" name="a0c310384d621e8eb5bc3a950323d107f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c310384d621e8eb5bc3a950323d107f">&#9670;&#160;</a></span>formatiere_dauer()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">verarbeitung.formatiere_dauer </td>
+          <td class="memname">formatiere_dauer </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>dauer</em></span></td><td>)</td>
           <td></td>
@@ -245,14 +265,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="ab139329c2ea484382d7fc617eebe3e10" name="ab139329c2ea484382d7fc617eebe3e10"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab139329c2ea484382d7fc617eebe3e10">&#9670;&#160;</a></span>hole_aussentemperatur()</h2>
+<a id="ac4e89b0c188d79bbfef6af6b9a542d0d" name="ac4e89b0c188d79bbfef6af6b9a542d0d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4e89b0c188d79bbfef6af6b9a542d0d">&#9670;&#160;</a></span>hole_aussentemperatur()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">verarbeitung.hole_aussentemperatur </td>
+          <td class="memname">hole_aussentemperatur </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>plz</em></span>, </td>
         </tr>
@@ -282,14 +302,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="a2f554b534e1ca7d6afd825bbd0c35870" name="a2f554b534e1ca7d6afd825bbd0c35870"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2f554b534e1ca7d6afd825bbd0c35870">&#9670;&#160;</a></span>hole_datenbank_transport_ids()</h2>
+<a id="adbec30457894eb4d8839d366f97dc2bc" name="adbec30457894eb4d8839d366f97dc2bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adbec30457894eb4d8839d366f97dc2bc">&#9670;&#160;</a></span>hole_datenbank_transport_ids()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">verarbeitung.hole_datenbank_transport_ids </td>
+          <td class="memname">hole_datenbank_transport_ids </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>company_id</em></span></td><td>)</td>
           <td></td>
@@ -308,14 +328,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="a2913593cc373dffe398dba6bdf40ca17" name="a2913593cc373dffe398dba6bdf40ca17"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2913593cc373dffe398dba6bdf40ca17">&#9670;&#160;</a></span>initialisiere_stammdaten()</h2>
+<a id="a9c144939f65625997da5dd5d07818cef" name="a9c144939f65625997da5dd5d07818cef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c144939f65625997da5dd5d07818cef">&#9670;&#160;</a></span>initialisiere_stammdaten()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">verarbeitung.initialisiere_stammdaten </td>
+          <td class="memname">initialisiere_stammdaten </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>hersteller</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="#ae265c1cd5cd30a9e22855fca4961346b">HERSTELLER_STANDARD</a></span></td><td>)</td>
           <td></td>
@@ -334,14 +354,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="a40ad0ad04d04361613b4a6da70467fb6" name="a40ad0ad04d04361613b4a6da70467fb6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a40ad0ad04d04361613b4a6da70467fb6">&#9670;&#160;</a></span>pruefe_stimmigkeit()</h2>
+<a id="a5d6a8bd85fd791e37de9604d51b26037" name="a5d6a8bd85fd791e37de9604d51b26037"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d6a8bd85fd791e37de9604d51b26037">&#9670;&#160;</a></span>pruefe_stimmigkeit()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">verarbeitung.pruefe_stimmigkeit </td>
+          <td class="memname">pruefe_stimmigkeit </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>bewegungen</em></span>, </td>
         </tr>
@@ -365,14 +385,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="abcdaff3a3dc8e59d9a30eb1cae284f3a" name="abcdaff3a3dc8e59d9a30eb1cae284f3a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abcdaff3a3dc8e59d9a30eb1cae284f3a">&#9670;&#160;</a></span>pruefe_temperatur()</h2>
+<a id="ad371f67a594dbb7e150606d40dfe0da0" name="ad371f67a594dbb7e150606d40dfe0da0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad371f67a594dbb7e150606d40dfe0da0">&#9670;&#160;</a></span>pruefe_temperatur()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">verarbeitung.pruefe_temperatur </td>
+          <td class="memname">pruefe_temperatur </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>bewegungen</em></span>, </td>
         </tr>
@@ -402,14 +422,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="afdd3a9d236842ec5f71c05676997cb46" name="afdd3a9d236842ec5f71c05676997cb46"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afdd3a9d236842ec5f71c05676997cb46">&#9670;&#160;</a></span>pruefe_transportdauer()</h2>
+<a id="a2bb99422ceb228124bb7c83182202d91" name="a2bb99422ceb228124bb7c83182202d91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2bb99422ceb228124bb7c83182202d91">&#9670;&#160;</a></span>pruefe_transportdauer()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">verarbeitung.pruefe_transportdauer </td>
+          <td class="memname">pruefe_transportdauer </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>bewegungen</em></span></td><td>)</td>
           <td></td>
@@ -428,14 +448,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="aa154e6522d794b3e5ab661555e5d33d2" name="aa154e6522d794b3e5ab661555e5d33d2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa154e6522d794b3e5ab661555e5d33d2">&#9670;&#160;</a></span>pruefe_ungekuehlte_uebergaenge()</h2>
+<a id="a95c8782f48650466314f5e9e9b397014" name="a95c8782f48650466314f5e9e9b397014"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a95c8782f48650466314f5e9e9b397014">&#9670;&#160;</a></span>pruefe_ungekuehlte_uebergaenge()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">verarbeitung.pruefe_ungekuehlte_uebergaenge </td>
+          <td class="memname">pruefe_ungekuehlte_uebergaenge </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>bewegungen</em></span>, </td>
         </tr>
@@ -465,14 +485,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="a2d2ce05dfebd7f76d05e5a5325eae94e" name="a2d2ce05dfebd7f76d05e5a5325eae94e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2d2ce05dfebd7f76d05e5a5325eae94e">&#9670;&#160;</a></span>verarbeite_transport()</h2>
+<a id="a27e82d50b5ebf19b3decc034662cc435" name="a27e82d50b5ebf19b3decc034662cc435"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27e82d50b5ebf19b3decc034662cc435">&#9670;&#160;</a></span>verarbeite_transport()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">verarbeitung.verarbeite_transport </td>
+          <td class="memname">verarbeite_transport </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>transport_id</em></span>, </td>
         </tr>
@@ -508,14 +528,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="ab05dc8db5711305bcf3bdc9c7607e8f2" name="ab05dc8db5711305bcf3bdc9c7607e8f2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab05dc8db5711305bcf3bdc9c7607e8f2">&#9670;&#160;</a></span>verarbeite_transportliste()</h2>
+<a id="a85742ea105b211a14cbb5c6ce1c49c87" name="a85742ea105b211a14cbb5c6ce1c49c87"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a85742ea105b211a14cbb5c6ce1c49c87">&#9670;&#160;</a></span>verarbeite_transportliste()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">verarbeitung.verarbeite_transportliste </td>
+          <td class="memname">verarbeite_transportliste </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>transport_ids</em></span>, </td>
         </tr>
@@ -658,7 +678,7 @@ Variablen</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a href="namespaceverarbeitung.html">verarbeitung</a></li>
-    <li class="footer">Erzeugt von <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+    <li class="footer">Erzeugt von <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
   </ul>
 </div>
 </body>

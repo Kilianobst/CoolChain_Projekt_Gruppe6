@@ -3,12 +3,11 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>CoolChain - Gruppe 6: IoT-Kühlkettenüberwachung – Gruppe 6</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="jquery.js"></script>
-<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">CoolChain - Gruppe 6
+   <div id="projectname">CoolChain - Gruppe 6<span id="projectnumber">&#160;3.0</span>
    </div>
    <div id="projectbrief">IoT-Kühlkettenüberwachung - BZTG</div>
   </td>
@@ -35,22 +34,47 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Erzeugt von Doxygen 1.14.0 -->
+<!-- Erzeugt von Doxygen 1.18.0 -->
 <script type="text/javascript">
-var searchBox = new SearchBox("searchBox", "search/",'.html');
+let searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-$(function() { codefold.init(); });
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-$(function() {
-  initMenu('',true,false,'search.php','Suchen',true);
-  $(function() { init_search(); });
-});
-</script>
-<div id="main-nav"></div>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Suchen" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -58,20 +82,16 @@ $(function() {
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" style="-moz-user-select:none;" 
-       class="ui-resizable-handle">
+  <div id="splitbar" class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-$(function(){initNavTree('index.html','',''); });
+document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow"
-     onmouseover="return searchBox.OnSearchSelectShow()"
-     onmouseout="return searchBox.OnSearchSelectHide()"
-     onkeydown="return searchBox.OnSearchSelectKey(event)">
+<div id="MSearchSelectWindow">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -104,6 +124,14 @@ $(function(){initNavTree('index.html','',''); });
 <td class="markdownTableBodyNone">Schule  </td><td class="markdownTableBodyNone">BZTG Oldenburg  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">Projektgruppe  </td><td class="markdownTableBodyNone">Gruppe 6  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Klasse  </td><td class="markdownTableBodyNone">ETS25  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Version  </td><td class="markdownTableBodyNone">3.0 - Finaler Abgabestand  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Stand  </td><td class="markdownTableBodyNone">30.12.2026  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Autoren  </td><td class="markdownTableBodyNone">Kilian Obst, Kai Meiners, Simon Tegeler  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">Programmiersprache  </td><td class="markdownTableBodyNone">Python  </td></tr>
 <tr class="markdownTableRowOdd">
@@ -151,6 +179,7 @@ $(function(){initNavTree('index.html','',''); });
 <p>Die Temperaturüberwachung wertet die gespeicherten Temperaturmesswerte der Kühlhäuser und Kühltransporter aus.</p>
 <p>Der zulässige Temperaturbereich liegt zwischen +2 °C und +4 °C.</p>
 <p>Temperaturwerte außerhalb dieses Bereichs werden als Abweichungen erkannt und gemeldet.</p>
+<p>Fehlende Temperaturmesswerte werden als Hinweis ausgegeben. Eine vollständige Temperaturprüfung ist in diesen Fällen nicht möglich. Es werden keine fehlenden Messwerte durch Schätzwerte ersetzt.</p>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
 5.2 Lieferdatenverschlüsselung</h2>
 <p>Die verschlüsselten Firmen- und Stationsdaten werden mithilfe des AES-Verfahrens im CBC-Modus entschlüsselt.</p>
@@ -170,11 +199,11 @@ $(function(){initNavTree('index.html','',''); });
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Datei  </th><th class="markdownTableHeadNone">Aufgabe  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">db_zugriff.py  </td><td class="markdownTableBodyNone">Datenbankverbindung, Datenabfragen und AES-Entschlüsselung  </td></tr>
+<td class="markdownTableBodyNone"><a class="el" href="db__zugriff_8py.html" title="Zentrale Schnittstelle für den Zugriff auf die SQL-Lieferkettendatenbank.">db_zugriff.py</a>  </td><td class="markdownTableBodyNone">Datenbankverbindung, Datenabfragen und AES-Entschlüsselung  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">verarbeitung.py  </td><td class="markdownTableBodyNone">Verarbeitung der Transportdaten und Durchführung der Prüfungen  </td></tr>
+<td class="markdownTableBodyNone"><a class="el" href="verarbeitung_8py.html" title="Zentrale Verarbeitungs- und Prüflogik der Kühlkettenüberwachung.">verarbeitung.py</a>  </td><td class="markdownTableBodyNone">Verarbeitung der Transportdaten und Durchführung der Prüfungen  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">main.py  </td><td class="markdownTableBodyNone">Programmsteuerung, Benutzereingaben und Ergebnisausgabe  </td></tr>
+<td class="markdownTableBodyNone"><a class="el" href="main_8py.html" title="Grafische Benutzeroberfläche (CustomTkinter) für die IoT-Kühlkettenüberwachung.">main.py</a>  </td><td class="markdownTableBodyNone">Programmsteuerung, Benutzereingaben und Ergebnisausgabe  </td></tr>
 </table>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
 6.1 Programmablauf</h2>
@@ -247,10 +276,16 @@ $(function(){initNavTree('index.html','',''); });
 <p>Die benötigten Python-Bibliotheken können mit folgendem Befehl installiert werden: </p><pre class="fragment">py -m pip install pyodbc pycryptodome requests customtkinter matplotlib
 </pre><h1 class="doxsection"><a class="anchor" id="autotoc_md17"></a>
 10. Bedienung des Programms</h1>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md18"></a>
+Programmstart</h2>
+<p>Die Anwendung kann direkt über die bereitgestellte <b>CoolChain_Ueberwachung.exe</b> im Ordner Abgabe gestartet werden.</p>
+<p>Alternativ kann das Python-Hauptprogramm gestartet werden: </p><pre class="fragment">py Abgabe/main.py
+</pre><h2 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
+Benutzeroberfläche</h2>
 <p>Nach dem Start verbindet sich die grafische Oberfläche automatisch mit der Datenbank. Transport-IDs lassen sich direkt eingeben oder über <b>„ID wählen…“</b> aussuchen; zusätzlich stehen Sammelprüfungen für die 20 Referenz-IDs und alle Datenbank-IDs zur Verfügung.</p>
 <p>Ein Visual-Crossing-API-Key kann optional ergänzt werden.</p>
 <p>Links zeigt die farblich markierte Übersichtstabelle alle Ergebnisse samt Filter (<b>Alle / Fehler / OK / Sonstige</b>). Rechts bieten die Tabs <b>„Prüfbericht“</b> und <b>„Temperaturverlauf“</b> alle Details sowie das Diagramm. Oben rechts lässt sich zwischen <b>Dark</b> und <b>Light</b> wechseln.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md18"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md20"></a>
 11. Test und Qualitätssicherung</h1>
 <p>Für die Überprüfung der Grundfunktionen stehen 20 vorgegebene Transport-IDs zur Verfügung.</p>
 <p>Diese umfassen sowohl fehlerfreie Transporte als auch verschiedene fehlerhafte Transportabläufe.</p>
@@ -265,13 +300,13 @@ $(function(){initNavTree('index.html','',''); });
 <li>Transporte ohne gespeicherte Bewegungsdaten</li>
 </ul>
 <p>Die Zusatzfunktionen werden durch geeignete Temperatur-, Entschlüsselungs- und Wetterdatentests überprüft.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md21"></a>
 12. Projektorganisation</h1>
 <p>Die Entwicklung erfolgt gemeinsam innerhalb der Projektgruppe 6.</p>
 <p>Die einzelnen Aufgaben werden auf die Gruppenmitglieder verteilt und anschließend in einer gemeinsamen Anwendung zusammengeführt.</p>
 <p>GitHub dient der gemeinsamen Versionsverwaltung und der Nachverfolgung von Programmänderungen.</p>
 <p>Die Projektorganisation orientiert sich an der agilen Projektmanagementmethode SCRUM.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md20"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md22"></a>
 13. Technische Dokumentation</h1>
 <p>Diese Dokumentation wurde mithilfe von Doxygen automatisch aus dem Python-Quellcode erstellt.</p>
 <p>Sie beinhaltet:</p>
@@ -284,7 +319,7 @@ $(function(){initNavTree('index.html','',''); });
 <li>Navigation zwischen den Programmbestandteilen</li>
 </ul>
 <p>Nach Änderungen am Quellcode kann die Dokumentation mithilfe des bereitgestellten PowerShell-Skripts erneut generiert werden.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md21"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md23"></a>
 14. Fazit</h1>
 <p>Das CoolChain-Projekt verbindet Datenbankzugriff, automatisierte Datenverarbeitung, Verschlüsselung und externe Wetterdaten zu einer gemeinsamen Anwendung zur Kühlkettenüberwachung.</p>
 <p>Durch den modularen Programmaufbau können die einzelnen Funktionen unabhängig voneinander gewartet, überprüft und erweitert werden.</p>
@@ -300,7 +335,7 @@ $(function(){initNavTree('index.html','',''); });
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Erzeugt von <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+    <li class="footer">Erzeugt von <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
   </ul>
 </div>
 </body>

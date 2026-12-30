@@ -19,9 +19,12 @@ var index =
     [ "7. Grenzwerte der Kühlkettenüberwachung", "index.html#autotoc_md14", null ],
     [ "8. Verwendete Technologien", "index.html#autotoc_md15", null ],
     [ "9. Installation und Voraussetzungen", "index.html#autotoc_md16", null ],
-    [ "10. Bedienung des Programms", "index.html#autotoc_md17", null ],
-    [ "11. Test und Qualitätssicherung", "index.html#autotoc_md18", null ],
-    [ "12. Projektorganisation", "index.html#autotoc_md19", null ],
-    [ "13. Technische Dokumentation", "index.html#autotoc_md20", null ],
-    [ "14. Fazit", "index.html#autotoc_md21", null ]
+    [ "10. Bedienung des Programms", "index.html#autotoc_md17", [
+      [ "Programmstart", "index.html#autotoc_md18", null ],
+      [ "Benutzeroberfläche", "index.html#autotoc_md19", null ]
+    ] ],
+    [ "11. Test und Qualitätssicherung", "index.html#autotoc_md20", null ],
+    [ "12. Projektorganisation", "index.html#autotoc_md21", null ],
+    [ "13. Technische Dokumentation", "index.html#autotoc_md22", null ],
+    [ "14. Fazit", "index.html#autotoc_md23", null ]
 ];

@@ -1,8 +1,10 @@
 PROJECT_NAME = "CoolChain - Gruppe 6"
+PROJECT_NUMBER = 3.0
 PROJECT_BRIEF = "IoT-Kühlkettenüberwachung - BZTG"
 OUTPUT_DIRECTORY = Dokumentation
 OUTPUT_LANGUAGE = German
 INPUT = .
+INPUT_ENCODING = UTF-8
 FILE_PATTERNS = *.py *.md
 RECURSIVE = NO
 EXTRACT_ALL = YES

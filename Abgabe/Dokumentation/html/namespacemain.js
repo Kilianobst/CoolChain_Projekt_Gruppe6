@@ -1,8 +1,8 @@
 var namespacemain =
 [
-    [ "CoolChainApp", "classmain_1_1_cool_chain_app.html", "classmain_1_1_cool_chain_app" ],
     [ "IdAuswahlDialog", "classmain_1_1_id_auswahl_dialog.html", "classmain_1_1_id_auswahl_dialog" ],
-    [ "main", "namespacemain.html#a3140e9a5b6a71ffbf498198cfc471b88", null ],
+    [ "CoolChainApp", "classmain_1_1_cool_chain_app.html", "classmain_1_1_cool_chain_app" ],
+    [ "main", "namespacemain.html#a51af30a60f9f02777c6396b8247e356f", null ],
     [ "AKZENT_FARBE", "namespacemain.html#a04f10884680faa0cc2db48c0693e49ca", null ],
     [ "AKZENT_HOVER", "namespacemain.html#a9eec19968591720d8f3ce70f239b735e", null ],
     [ "HERSTELLER", "namespacemain.html#a533c365ebc395e829057a427a69e8e1b", null ],

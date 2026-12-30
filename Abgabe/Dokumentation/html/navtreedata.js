@@ -55,6 +55,6 @@ var NAVTREEINDEX =
 "annotated.html"
 ];
 
-var SYNCONMSG = 'Klicken um Panelsynchronisation auszuschalten';
-var SYNCOFFMSG = 'Klicken um Panelsynchronisation einzuschalten';
-var LISTOFALLMEMBERS = 'Aufstellung aller Elemente';
+const SYNCONMSG = 'Klicken um Panelsynchronisation auszuschalten';
+const SYNCOFFMSG = 'Klicken um Panelsynchronisation einzuschalten';
+const LISTOFALLMEMBERS = 'Aufstellung aller Elemente';

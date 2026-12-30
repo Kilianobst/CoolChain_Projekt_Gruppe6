@@ -3,12 +3,11 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>CoolChain - Gruppe 6: Paketelemente</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="jquery.js"></script>
-<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">CoolChain - Gruppe 6
+   <div id="projectname">CoolChain - Gruppe 6<span id="projectnumber">&#160;3.0</span>
    </div>
    <div id="projectbrief">IoT-Kühlkettenüberwachung - BZTG</div>
   </td>
@@ -35,22 +34,47 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Erzeugt von Doxygen 1.14.0 -->
+<!-- Erzeugt von Doxygen 1.18.0 -->
 <script type="text/javascript">
-var searchBox = new SearchBox("searchBox", "search/",'.html');
+let searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-$(function() { codefold.init(); });
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-$(function() {
-  initMenu('',true,false,'search.php','Suchen',true);
-  $(function() { init_search(); });
-});
-</script>
-<div id="main-nav"></div>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Suchen" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -58,20 +82,16 @@ $(function() {
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" style="-moz-user-select:none;" 
-       class="ui-resizable-handle">
+  <div id="splitbar" class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-$(function(){initNavTree('namespacemembers_func.html','',''); });
+document.addEventListener('DOMContentLoaded',() => { initNavTree('namespacemembers_func.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow"
-     onmouseover="return searchBox.OnSearchSelectShow()"
-     onmouseout="return searchBox.OnSearchSelectHide()"
-     onkeydown="return searchBox.OnSearchSelectKey(event)">
+<div id="MSearchSelectWindow">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -90,28 +110,28 @@ $(function(){initNavTree('namespacemembers_func.html','',''); });
 
 <div class="contents">
 <div class="textblock">Hier folgt eine Liste mit Verweisen auf die Namensraum-Dokumentation für Hier folgt eine Liste mit Verweisen auf die Namensraum-Dokumentation für jede dokumentierteFunktion mit Verweise auf dem sich beziehenden Namensraum:</div><ul>
-<li>_bereinige_bewegungen()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#ad504b2401cd11e26c65fe949d1a1ad13">verarbeitung</a></li>
-<li>_entschluessele_feld()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#aaac582b634a5b0c25e78ef5e1acc1a38">db_zugriff</a></li>
-<li>_ermittle_odbc_treiber()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#ad249348aac73b2b0c15220d13d0bcf2c">db_zugriff</a></li>
-<li>_fuege_meldung_hinzu()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#ae790f623cb15683eb01d8e5e53601369">verarbeitung</a></li>
-<li>baue_verbindung()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#a995cdd1b3b82d6f9518a517c05c4ae78">db_zugriff</a></li>
-<li>finde_company_id()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#a180c43a598a851c5f32719a174fc7246">db_zugriff</a></li>
-<li>formatiere_dauer()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#a5b1c26c6ac72c03a059272a3d40eee0b">verarbeitung</a></li>
-<li>hole_alle_transport_ids()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#a7d57f66b9c316b3dbe8006c03e938687">db_zugriff</a></li>
-<li>hole_aussentemperatur()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#ab139329c2ea484382d7fc617eebe3e10">verarbeitung</a></li>
-<li>hole_bewegungen()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#a336ce3e9489d122f342b5faf2e8829cd">db_zugriff</a></li>
-<li>hole_datenbank_transport_ids()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#a2f554b534e1ca7d6afd825bbd0c35870">verarbeitung</a></li>
-<li>hole_firmen()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#af3a8e141a1273abe9eed3b23ec2fa08a">db_zugriff</a></li>
-<li>hole_stationen()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#a54b6cd4e660b70a49cefcd3def954a39">db_zugriff</a></li>
-<li>hole_temperaturdaten()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#a4f3c875477ba320d675b95607aabd5ec">db_zugriff</a></li>
-<li>initialisiere_stammdaten()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#a2913593cc373dffe398dba6bdf40ca17">verarbeitung</a></li>
-<li>main()&#160;:&#160;<a class="el" href="namespacemain.html#a3140e9a5b6a71ffbf498198cfc471b88">main</a></li>
-<li>pruefe_stimmigkeit()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#a40ad0ad04d04361613b4a6da70467fb6">verarbeitung</a></li>
-<li>pruefe_temperatur()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#abcdaff3a3dc8e59d9a30eb1cae284f3a">verarbeitung</a></li>
-<li>pruefe_transportdauer()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#afdd3a9d236842ec5f71c05676997cb46">verarbeitung</a></li>
-<li>pruefe_ungekuehlte_uebergaenge()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#aa154e6522d794b3e5ab661555e5d33d2">verarbeitung</a></li>
-<li>verarbeite_transport()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#a2d2ce05dfebd7f76d05e5a5325eae94e">verarbeitung</a></li>
-<li>verarbeite_transportliste()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#ab05dc8db5711305bcf3bdc9c7607e8f2">verarbeitung</a></li>
+<li>_bereinige_bewegungen()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#a468193fe116a767583c2f70a622148d7">verarbeitung</a></li>
+<li>_entschluessele_feld()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#a0e7c46031f84c491121f8a3871ad833d">db_zugriff</a></li>
+<li>_ermittle_odbc_treiber()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#a6e5983fa8be020bff004fbc43fc9ecf7">db_zugriff</a></li>
+<li>_fuege_meldung_hinzu()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#a8ebb42b8246ef680566096d3f5047158">verarbeitung</a></li>
+<li>baue_verbindung()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#a38c0ad4f659d77932efafb42bc631e5c">db_zugriff</a></li>
+<li>finde_company_id()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#a596875e9e82783da0fe431e4e98f67f7">db_zugriff</a></li>
+<li>formatiere_dauer()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#a0c310384d621e8eb5bc3a950323d107f">verarbeitung</a></li>
+<li>hole_alle_transport_ids()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#a4b1d946b73db6c6fc47b67822536fb25">db_zugriff</a></li>
+<li>hole_aussentemperatur()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#ac4e89b0c188d79bbfef6af6b9a542d0d">verarbeitung</a></li>
+<li>hole_bewegungen()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#ac836f0e5883a439332e0d614038432e5">db_zugriff</a></li>
+<li>hole_datenbank_transport_ids()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#adbec30457894eb4d8839d366f97dc2bc">verarbeitung</a></li>
+<li>hole_firmen()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#afefad4eaf3d556291f4e19ddca20e905">db_zugriff</a></li>
+<li>hole_stationen()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#a174b8824152f9fb6b63c09e4ce44b2ed">db_zugriff</a></li>
+<li>hole_temperaturdaten()&#160;:&#160;<a class="el" href="namespacedb__zugriff.html#ab614fe94ca08d22f3b7587e027782ee2">db_zugriff</a></li>
+<li>initialisiere_stammdaten()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#a9c144939f65625997da5dd5d07818cef">verarbeitung</a></li>
+<li>main()&#160;:&#160;<a class="el" href="namespacemain.html#a51af30a60f9f02777c6396b8247e356f">main</a></li>
+<li>pruefe_stimmigkeit()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#a5d6a8bd85fd791e37de9604d51b26037">verarbeitung</a></li>
+<li>pruefe_temperatur()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#ad371f67a594dbb7e150606d40dfe0da0">verarbeitung</a></li>
+<li>pruefe_transportdauer()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#a2bb99422ceb228124bb7c83182202d91">verarbeitung</a></li>
+<li>pruefe_ungekuehlte_uebergaenge()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#a95c8782f48650466314f5e9e9b397014">verarbeitung</a></li>
+<li>verarbeite_transport()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#a27e82d50b5ebf19b3decc034662cc435">verarbeitung</a></li>
+<li>verarbeite_transportliste()&#160;:&#160;<a class="el" href="namespaceverarbeitung.html#a85742ea105b211a14cbb5c6ce1c49c87">verarbeitung</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
@@ -119,7 +139,7 @@ $(function(){initNavTree('namespacemembers_func.html','',''); });
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Erzeugt von <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+    <li class="footer">Erzeugt von <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
   </ul>
 </div>
 </body>

@@ -7,6 +7,10 @@
 | Projektname | CoolChain – IoT-Kühlkettenüberwachung |
 | Schule | BZTG Oldenburg |
 | Projektgruppe | Gruppe 6 |
+| Klasse | ETS25 |
+| Version | 3.0 - Finaler Abgabestand |
+| Stand | 30.12.2026 |
+| Autoren | Kilian Obst, Kai Meiners, Simon Tegeler |
 | Programmiersprache | Python |
 | Entwicklungsumgebung | Visual Studio Code |
 | Versionsverwaltung | Git und GitHub |
@@ -76,6 +80,10 @@ Der zulässige Temperaturbereich liegt zwischen
 
 Temperaturwerte außerhalb dieses Bereichs werden
 als Abweichungen erkannt und gemeldet.
+
+Fehlende Temperaturmesswerte werden als Hinweis ausgegeben.
+Eine vollständige Temperaturprüfung ist in diesen Fällen nicht möglich.
+Es werden keine fehlenden Messwerte durch Schätzwerte ersetzt.
 
 ### 5.2 Lieferdatenverschlüsselung
 
@@ -175,6 +183,17 @@ Die benötigten Python-Bibliotheken können mit folgendem Befehl installiert wer
     py -m pip install pyodbc pycryptodome requests customtkinter matplotlib
 
 ## 10. Bedienung des Programms
+
+### Programmstart
+
+Die Anwendung kann direkt über die bereitgestellte
+**CoolChain_Ueberwachung.exe** im Ordner Abgabe gestartet werden.
+
+Alternativ kann das Python-Hauptprogramm gestartet werden:
+
+    py Abgabe/main.py
+
+### Benutzeroberfläche
 
 Nach dem Start verbindet sich die grafische Oberfläche automatisch
 mit der Datenbank. Transport-IDs lassen sich direkt eingeben oder

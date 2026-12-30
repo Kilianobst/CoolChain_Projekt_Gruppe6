@@ -3,12 +3,11 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>CoolChain - Gruppe 6: db_zugriff-Namensbereichsreferenz</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="jquery.js"></script>
-<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">CoolChain - Gruppe 6
+   <div id="projectname">CoolChain - Gruppe 6<span id="projectnumber">&#160;3.0</span>
    </div>
    <div id="projectbrief">IoT-Kühlkettenüberwachung - BZTG</div>
   </td>
@@ -35,22 +34,47 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Erzeugt von Doxygen 1.14.0 -->
+<!-- Erzeugt von Doxygen 1.18.0 -->
 <script type="text/javascript">
-var searchBox = new SearchBox("searchBox", "search/",'.html');
+let searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-$(function() { codefold.init(); });
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-$(function() {
-  initMenu('',true,false,'search.php','Suchen',true);
-  $(function() { init_search(); });
-});
-</script>
-<div id="main-nav"></div>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Suchen" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -58,20 +82,16 @@ $(function() {
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" style="-moz-user-select:none;" 
-       class="ui-resizable-handle">
+  <div id="splitbar" class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-$(function(){initNavTree('namespacedb__zugriff.html','',''); });
+document.addEventListener('DOMContentLoaded',() => { initNavTree('namespacedb__zugriff.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow"
-     onmouseover="return searchBox.OnSearchSelectShow()"
-     onmouseout="return searchBox.OnSearchSelectHide()"
-     onkeydown="return searchBox.OnSearchSelectKey(event)">
+<div id="MSearchSelectWindow">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -95,36 +115,36 @@ $(function(){initNavTree('namespacedb__zugriff.html','',''); });
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Funktionen</h2></td></tr>
-<tr class="memitem:ad249348aac73b2b0c15220d13d0bcf2c" id="r_ad249348aac73b2b0c15220d13d0bcf2c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad249348aac73b2b0c15220d13d0bcf2c">_ermittle_odbc_treiber</a> ()</td></tr>
-<tr class="memdesc:ad249348aac73b2b0c15220d13d0bcf2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wählt automatisch einen installierten SQL-Server-ODBC-Treiber aus.  <br /></td></tr>
-<tr class="memitem:a995cdd1b3b82d6f9518a517c05c4ae78" id="r_a995cdd1b3b82d6f9518a517c05c4ae78"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a995cdd1b3b82d6f9518a517c05c4ae78">baue_verbindung</a> ()</td></tr>
-<tr class="memdesc:a995cdd1b3b82d6f9518a517c05c4ae78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Öffnet eine neue Verbindung zur SQL-Datenbank.  <br /></td></tr>
-<tr class="memitem:aaac582b634a5b0c25e78ef5e1acc1a38" id="r_aaac582b634a5b0c25e78ef5e1acc1a38"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaac582b634a5b0c25e78ef5e1acc1a38">_entschluessele_feld</a> (rohdaten)</td></tr>
-<tr class="memdesc:aaac582b634a5b0c25e78ef5e1acc1a38"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entschlüsselt einen binären AES-CBC-Datenbankwert in Klartext.  <br /></td></tr>
-<tr class="memitem:af3a8e141a1273abe9eed3b23ec2fa08a" id="r_af3a8e141a1273abe9eed3b23ec2fa08a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af3a8e141a1273abe9eed3b23ec2fa08a">hole_firmen</a> ()</td></tr>
-<tr class="memdesc:af3a8e141a1273abe9eed3b23ec2fa08a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lädt und entschlüsselt alle Firmen aus dbo.company_crypt.  <br /></td></tr>
-<tr class="memitem:a180c43a598a851c5f32719a174fc7246" id="r_a180c43a598a851c5f32719a174fc7246"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a180c43a598a851c5f32719a174fc7246">finde_company_id</a> (firmenname=&quot;Food Solution Hildesheim&quot;)</td></tr>
-<tr class="memdesc:a180c43a598a851c5f32719a174fc7246"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ermittelt die companyID zu einem gegebenen Firmennamen.  <br /></td></tr>
-<tr class="memitem:a54b6cd4e660b70a49cefcd3def954a39" id="r_a54b6cd4e660b70a49cefcd3def954a39"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a54b6cd4e660b70a49cefcd3def954a39">hole_stationen</a> ()</td></tr>
-<tr class="memdesc:a54b6cd4e660b70a49cefcd3def954a39"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lädt und entschlüsselt alle Kühlstationen aus dbo.transportstation_crypt.  <br /></td></tr>
-<tr class="memitem:a336ce3e9489d122f342b5faf2e8829cd" id="r_a336ce3e9489d122f342b5faf2e8829cd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a336ce3e9489d122f342b5faf2e8829cd">hole_bewegungen</a> (transport_id, company_id=None)</td></tr>
-<tr class="memdesc:a336ce3e9489d122f342b5faf2e8829cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lädt alle Ein- und Auscheck-Ereignisse eines Transports chronologisch.  <br /></td></tr>
-<tr class="memitem:a7d57f66b9c316b3dbe8006c03e938687" id="r_a7d57f66b9c316b3dbe8006c03e938687"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d57f66b9c316b3dbe8006c03e938687">hole_alle_transport_ids</a> (company_id=None)</td></tr>
-<tr class="memdesc:a7d57f66b9c316b3dbe8006c03e938687"><td class="mdescLeft">&#160;</td><td class="mdescRight">Liest alle eindeutigen Transport-IDs aus dbo.coolchain aus.  <br /></td></tr>
-<tr class="memitem:a4f3c875477ba320d675b95607aabd5ec" id="r_a4f3c875477ba320d675b95607aabd5ec"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4f3c875477ba320d675b95607aabd5ec">hole_temperaturdaten</a> (station_id, startzeit, endzeit=None)</td></tr>
-<tr class="memdesc:a4f3c875477ba320d675b95607aabd5ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lädt Temperaturmesswerte einer Station für einen Aufenthaltszeitraum (Stufe 2).  <br /></td></tr>
+<tr class="memitem:a6e5983fa8be020bff004fbc43fc9ecf7" id="r_a6e5983fa8be020bff004fbc43fc9ecf7"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a6e5983fa8be020bff004fbc43fc9ecf7">_ermittle_odbc_treiber</a> ()</td></tr>
+<tr class="memdesc:a6e5983fa8be020bff004fbc43fc9ecf7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wählt automatisch einen installierten SQL-Server-ODBC-Treiber aus.  <br /></td></tr>
+<tr class="memitem:a38c0ad4f659d77932efafb42bc631e5c" id="r_a38c0ad4f659d77932efafb42bc631e5c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a38c0ad4f659d77932efafb42bc631e5c">baue_verbindung</a> ()</td></tr>
+<tr class="memdesc:a38c0ad4f659d77932efafb42bc631e5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Öffnet eine neue Verbindung zur SQL-Datenbank.  <br /></td></tr>
+<tr class="memitem:a0e7c46031f84c491121f8a3871ad833d" id="r_a0e7c46031f84c491121f8a3871ad833d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a0e7c46031f84c491121f8a3871ad833d">_entschluessele_feld</a> (rohdaten)</td></tr>
+<tr class="memdesc:a0e7c46031f84c491121f8a3871ad833d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entschlüsselt einen binären AES-CBC-Datenbankwert in Klartext.  <br /></td></tr>
+<tr class="memitem:afefad4eaf3d556291f4e19ddca20e905" id="r_afefad4eaf3d556291f4e19ddca20e905"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#afefad4eaf3d556291f4e19ddca20e905">hole_firmen</a> ()</td></tr>
+<tr class="memdesc:afefad4eaf3d556291f4e19ddca20e905"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lädt und entschlüsselt alle Firmen aus dbo.company_crypt.  <br /></td></tr>
+<tr class="memitem:a596875e9e82783da0fe431e4e98f67f7" id="r_a596875e9e82783da0fe431e4e98f67f7"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a596875e9e82783da0fe431e4e98f67f7">finde_company_id</a> (firmenname=&quot;Food Solution Hildesheim&quot;)</td></tr>
+<tr class="memdesc:a596875e9e82783da0fe431e4e98f67f7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ermittelt die companyID zu einem gegebenen Firmennamen.  <br /></td></tr>
+<tr class="memitem:a174b8824152f9fb6b63c09e4ce44b2ed" id="r_a174b8824152f9fb6b63c09e4ce44b2ed"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a174b8824152f9fb6b63c09e4ce44b2ed">hole_stationen</a> ()</td></tr>
+<tr class="memdesc:a174b8824152f9fb6b63c09e4ce44b2ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lädt und entschlüsselt alle Kühlstationen aus dbo.transportstation_crypt.  <br /></td></tr>
+<tr class="memitem:ac836f0e5883a439332e0d614038432e5" id="r_ac836f0e5883a439332e0d614038432e5"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac836f0e5883a439332e0d614038432e5">hole_bewegungen</a> (transport_id, company_id=None)</td></tr>
+<tr class="memdesc:ac836f0e5883a439332e0d614038432e5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lädt alle Ein- und Auscheck-Ereignisse eines Transports chronologisch.  <br /></td></tr>
+<tr class="memitem:a4b1d946b73db6c6fc47b67822536fb25" id="r_a4b1d946b73db6c6fc47b67822536fb25"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a4b1d946b73db6c6fc47b67822536fb25">hole_alle_transport_ids</a> (company_id=None)</td></tr>
+<tr class="memdesc:a4b1d946b73db6c6fc47b67822536fb25"><td class="mdescLeft">&#160;</td><td class="mdescRight">Liest alle eindeutigen Transport-IDs aus dbo.coolchain aus.  <br /></td></tr>
+<tr class="memitem:ab614fe94ca08d22f3b7587e027782ee2" id="r_ab614fe94ca08d22f3b7587e027782ee2"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ab614fe94ca08d22f3b7587e027782ee2">hole_temperaturdaten</a> (station_id, startzeit, endzeit=None)</td></tr>
+<tr class="memdesc:ab614fe94ca08d22f3b7587e027782ee2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lädt Temperaturmesswerte einer Station für einen Aufenthaltszeitraum (Stufe 2).  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variablen</h2></td></tr>
-<tr class="memitem:a57ca39f0e1f89a689dbd2dab3df07fd3" id="r_a57ca39f0e1f89a689dbd2dab3df07fd3"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57ca39f0e1f89a689dbd2dab3df07fd3">DB_SERVER</a> = &quot;tcp:sc-db-server1.database.windows.net,1433&quot;</td></tr>
-<tr class="memitem:ad5f820d4a6579279dbd4dde53e30bb88" id="r_ad5f820d4a6579279dbd4dde53e30bb88"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad5f820d4a6579279dbd4dde53e30bb88">DB_NAME</a> = &quot;supplychain&quot;</td></tr>
-<tr class="memitem:a43dc7f58a2135bd5621645d8cef61882" id="r_a43dc7f58a2135bd5621645d8cef61882"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43dc7f58a2135bd5621645d8cef61882">cid</a> = <a class="el" href="#a180c43a598a851c5f32719a174fc7246">finde_company_id</a>(&quot;Food Solution Hildesheim&quot;)</td></tr>
-<tr class="memitem:a5aaf67934cc6726bb78d1338efc39dea" id="r_a5aaf67934cc6726bb78d1338efc39dea"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5aaf67934cc6726bb78d1338efc39dea">alle_stationen</a> = <a class="el" href="#a54b6cd4e660b70a49cefcd3def954a39">hole_stationen</a>()</td></tr>
-<tr class="memitem:a98a4c54126e19b297adc65f4ee4bbda7" id="r_a98a4c54126e19b297adc65f4ee4bbda7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98a4c54126e19b297adc65f4ee4bbda7">alle_ids</a> = <a class="el" href="#a7d57f66b9c316b3dbe8006c03e938687">hole_alle_transport_ids</a>(company_id=<a class="el" href="#a43dc7f58a2135bd5621645d8cef61882">cid</a>)</td></tr>
+<tr class="memitem:a57ca39f0e1f89a689dbd2dab3df07fd3" id="r_a57ca39f0e1f89a689dbd2dab3df07fd3"><td class="memItemLeft">str&#160;</td><td class="memItemRight"><a class="el" href="#a57ca39f0e1f89a689dbd2dab3df07fd3">DB_SERVER</a> = &quot;tcp:sc-db-server1.database.windows.net,1433&quot;</td></tr>
+<tr class="memitem:ad5f820d4a6579279dbd4dde53e30bb88" id="r_ad5f820d4a6579279dbd4dde53e30bb88"><td class="memItemLeft">str&#160;</td><td class="memItemRight"><a class="el" href="#ad5f820d4a6579279dbd4dde53e30bb88">DB_NAME</a> = &quot;supplychain&quot;</td></tr>
+<tr class="memitem:a43dc7f58a2135bd5621645d8cef61882" id="r_a43dc7f58a2135bd5621645d8cef61882"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a43dc7f58a2135bd5621645d8cef61882">cid</a> = <a class="el" href="#a596875e9e82783da0fe431e4e98f67f7">finde_company_id</a>(&quot;Food Solution Hildesheim&quot;)</td></tr>
+<tr class="memitem:a5aaf67934cc6726bb78d1338efc39dea" id="r_a5aaf67934cc6726bb78d1338efc39dea"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a5aaf67934cc6726bb78d1338efc39dea">alle_stationen</a> = <a class="el" href="#a174b8824152f9fb6b63c09e4ce44b2ed">hole_stationen</a>()</td></tr>
+<tr class="memitem:a98a4c54126e19b297adc65f4ee4bbda7" id="r_a98a4c54126e19b297adc65f4ee4bbda7"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a98a4c54126e19b297adc65f4ee4bbda7">alle_ids</a> = <a class="el" href="#a4b1d946b73db6c6fc47b67822536fb25">hole_alle_transport_ids</a>(company_id=<a class="el" href="#a43dc7f58a2135bd5621645d8cef61882">cid</a>)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Dokumentation der Funktionen</h2>
-<a id="aaac582b634a5b0c25e78ef5e1acc1a38" name="aaac582b634a5b0c25e78ef5e1acc1a38"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaac582b634a5b0c25e78ef5e1acc1a38">&#9670;&#160;</a></span>_entschluessele_feld()</h2>
+<a id="a0e7c46031f84c491121f8a3871ad833d" name="a0e7c46031f84c491121f8a3871ad833d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e7c46031f84c491121f8a3871ad833d">&#9670;&#160;</a></span>_entschluessele_feld()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -133,7 +153,7 @@ Variablen</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">db_zugriff._entschluessele_feld </td>
+          <td class="memname">_entschluessele_feld </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>rohdaten</em></span></td><td>)</td>
           <td></td>
@@ -157,8 +177,8 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="ad249348aac73b2b0c15220d13d0bcf2c" name="ad249348aac73b2b0c15220d13d0bcf2c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad249348aac73b2b0c15220d13d0bcf2c">&#9670;&#160;</a></span>_ermittle_odbc_treiber()</h2>
+<a id="a6e5983fa8be020bff004fbc43fc9ecf7" name="a6e5983fa8be020bff004fbc43fc9ecf7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e5983fa8be020bff004fbc43fc9ecf7">&#9670;&#160;</a></span>_ermittle_odbc_treiber()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -167,7 +187,7 @@ Variablen</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">db_zugriff._ermittle_odbc_treiber </td>
+          <td class="memname">_ermittle_odbc_treiber </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -185,14 +205,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="a995cdd1b3b82d6f9518a517c05c4ae78" name="a995cdd1b3b82d6f9518a517c05c4ae78"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a995cdd1b3b82d6f9518a517c05c4ae78">&#9670;&#160;</a></span>baue_verbindung()</h2>
+<a id="a38c0ad4f659d77932efafb42bc631e5c" name="a38c0ad4f659d77932efafb42bc631e5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38c0ad4f659d77932efafb42bc631e5c">&#9670;&#160;</a></span>baue_verbindung()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">db_zugriff.baue_verbindung </td>
+          <td class="memname">baue_verbindung </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -205,14 +225,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="a180c43a598a851c5f32719a174fc7246" name="a180c43a598a851c5f32719a174fc7246"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a180c43a598a851c5f32719a174fc7246">&#9670;&#160;</a></span>finde_company_id()</h2>
+<a id="a596875e9e82783da0fe431e4e98f67f7" name="a596875e9e82783da0fe431e4e98f67f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a596875e9e82783da0fe431e4e98f67f7">&#9670;&#160;</a></span>finde_company_id()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">db_zugriff.finde_company_id </td>
+          <td class="memname">finde_company_id </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>firmenname</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;Food&#160;Solution&#160;Hildesheim&quot;</span></td><td>)</td>
           <td></td>
@@ -231,14 +251,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="a7d57f66b9c316b3dbe8006c03e938687" name="a7d57f66b9c316b3dbe8006c03e938687"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7d57f66b9c316b3dbe8006c03e938687">&#9670;&#160;</a></span>hole_alle_transport_ids()</h2>
+<a id="a4b1d946b73db6c6fc47b67822536fb25" name="a4b1d946b73db6c6fc47b67822536fb25"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b1d946b73db6c6fc47b67822536fb25">&#9670;&#160;</a></span>hole_alle_transport_ids()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">db_zugriff.hole_alle_transport_ids </td>
+          <td class="memname">hole_alle_transport_ids </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>company_id</em></span><span class="paramdefsep"> = </span><span class="paramdefval">None</span></td><td>)</td>
           <td></td>
@@ -257,14 +277,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="a336ce3e9489d122f342b5faf2e8829cd" name="a336ce3e9489d122f342b5faf2e8829cd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a336ce3e9489d122f342b5faf2e8829cd">&#9670;&#160;</a></span>hole_bewegungen()</h2>
+<a id="ac836f0e5883a439332e0d614038432e5" name="ac836f0e5883a439332e0d614038432e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac836f0e5883a439332e0d614038432e5">&#9670;&#160;</a></span>hole_bewegungen()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">db_zugriff.hole_bewegungen </td>
+          <td class="memname">hole_bewegungen </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>transport_id</em></span>, </td>
         </tr>
@@ -288,14 +308,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="af3a8e141a1273abe9eed3b23ec2fa08a" name="af3a8e141a1273abe9eed3b23ec2fa08a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af3a8e141a1273abe9eed3b23ec2fa08a">&#9670;&#160;</a></span>hole_firmen()</h2>
+<a id="afefad4eaf3d556291f4e19ddca20e905" name="afefad4eaf3d556291f4e19ddca20e905"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afefad4eaf3d556291f4e19ddca20e905">&#9670;&#160;</a></span>hole_firmen()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">db_zugriff.hole_firmen </td>
+          <td class="memname">hole_firmen </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -308,14 +328,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="a54b6cd4e660b70a49cefcd3def954a39" name="a54b6cd4e660b70a49cefcd3def954a39"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a54b6cd4e660b70a49cefcd3def954a39">&#9670;&#160;</a></span>hole_stationen()</h2>
+<a id="a174b8824152f9fb6b63c09e4ce44b2ed" name="a174b8824152f9fb6b63c09e4ce44b2ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a174b8824152f9fb6b63c09e4ce44b2ed">&#9670;&#160;</a></span>hole_stationen()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">db_zugriff.hole_stationen </td>
+          <td class="memname">hole_stationen </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -328,14 +348,14 @@ Variablen</h2></td></tr>
 
 </div>
 </div>
-<a id="a4f3c875477ba320d675b95607aabd5ec" name="a4f3c875477ba320d675b95607aabd5ec"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4f3c875477ba320d675b95607aabd5ec">&#9670;&#160;</a></span>hole_temperaturdaten()</h2>
+<a id="ab614fe94ca08d22f3b7587e027782ee2" name="ab614fe94ca08d22f3b7587e027782ee2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab614fe94ca08d22f3b7587e027782ee2">&#9670;&#160;</a></span>hole_temperaturdaten()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">db_zugriff.hole_temperaturdaten </td>
+          <td class="memname">hole_temperaturdaten </td>
           <td>(</td>
           <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>station_id</em></span>, </td>
         </tr>
@@ -373,7 +393,7 @@ Variablen</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">db_zugriff.alle_ids = <a class="el" href="#a7d57f66b9c316b3dbe8006c03e938687">hole_alle_transport_ids</a>(company_id=<a class="el" href="#a43dc7f58a2135bd5621645d8cef61882">cid</a>)</td>
+          <td class="memname">db_zugriff.alle_ids = <a class="el" href="#a4b1d946b73db6c6fc47b67822536fb25">hole_alle_transport_ids</a>(company_id=<a class="el" href="#a43dc7f58a2135bd5621645d8cef61882">cid</a>)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -387,7 +407,7 @@ Variablen</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">db_zugriff.alle_stationen = <a class="el" href="#a54b6cd4e660b70a49cefcd3def954a39">hole_stationen</a>()</td>
+          <td class="memname">db_zugriff.alle_stationen = <a class="el" href="#a174b8824152f9fb6b63c09e4ce44b2ed">hole_stationen</a>()</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -401,7 +421,7 @@ Variablen</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">db_zugriff.cid = <a class="el" href="#a180c43a598a851c5f32719a174fc7246">finde_company_id</a>(&quot;Food Solution Hildesheim&quot;)</td>
+          <td class="memname">db_zugriff.cid = <a class="el" href="#a596875e9e82783da0fe431e4e98f67f7">finde_company_id</a>(&quot;Food Solution Hildesheim&quot;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -450,7 +470,7 @@ Variablen</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a href="namespacedb__zugriff.html">db_zugriff</a></li>
-    <li class="footer">Erzeugt von <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+    <li class="footer">Erzeugt von <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
   </ul>
 </div>
 </body>

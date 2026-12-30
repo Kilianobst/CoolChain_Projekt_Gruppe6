@@ -3,12 +3,11 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.14.0"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>CoolChain - Gruppe 6: main.CoolChainApp Klassenreferenz</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="jquery.js"></script>
-<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +25,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">CoolChain - Gruppe 6
+   <div id="projectname">CoolChain - Gruppe 6<span id="projectnumber">&#160;3.0</span>
    </div>
    <div id="projectbrief">IoT-Kühlkettenüberwachung - BZTG</div>
   </td>
@@ -35,22 +34,47 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Erzeugt von Doxygen 1.14.0 -->
+<!-- Erzeugt von Doxygen 1.18.0 -->
 <script type="text/javascript">
-var searchBox = new SearchBox("searchBox", "search/",'.html');
+let searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-$(function() { codefold.init(); });
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-$(function() {
-  initMenu('',true,false,'search.php','Suchen',true);
-  $(function() { init_search(); });
-});
-</script>
-<div id="main-nav"></div>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Suchen" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -58,20 +82,16 @@ $(function() {
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" style="-moz-user-select:none;" 
-       class="ui-resizable-handle">
+  <div id="splitbar" class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-$(function(){initNavTree('classmain_1_1_cool_chain_app.html','','classmain_1_1_cool_chain_app-members'); });
+document.addEventListener('DOMContentLoaded',() => { initNavTree('classmain_1_1_cool_chain_app.html','','classmain_1_1_cool_chain_app-members'); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow"
-     onmouseover="return searchBox.OnSearchSelectShow()"
-     onmouseout="return searchBox.OnSearchSelectHide()"
-     onkeydown="return searchBox.OnSearchSelectKey(event)">
+<div id="MSearchSelectWindow">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -104,102 +124,102 @@ Klassendiagramm für main.CoolChainApp:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Öffentliche Methoden</h2></td></tr>
-<tr class="memitem:a98ed52f556101f50982c5cab9b007b97" id="r_a98ed52f556101f50982c5cab9b007b97"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98ed52f556101f50982c5cab9b007b97">__init__</a> (self)</td></tr>
+<tr class="memitem:a98ed52f556101f50982c5cab9b007b97" id="r_a98ed52f556101f50982c5cab9b007b97"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a98ed52f556101f50982c5cab9b007b97">__init__</a> (self)</td></tr>
 <tr class="memdesc:a98ed52f556101f50982c5cab9b007b97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Initialisiert Fenster, Layout, Tabellen-Styling und Datenbankverbindung.  <br /></td></tr>
-<tr class="memitem:aa690031467928fa733e9dedfabaf8657" id="r_aa690031467928fa733e9dedfabaf8657"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa690031467928fa733e9dedfabaf8657">on_id_auswahl_oeffnen</a> (self)</td></tr>
+<tr class="memitem:aa690031467928fa733e9dedfabaf8657" id="r_aa690031467928fa733e9dedfabaf8657"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa690031467928fa733e9dedfabaf8657">on_id_auswahl_oeffnen</a> (self)</td></tr>
 <tr class="memdesc:aa690031467928fa733e9dedfabaf8657"><td class="mdescLeft">&#160;</td><td class="mdescRight">Öffnet den Dialog zur Auswahl einer Transport-ID aus einer Übersicht.  <br /></td></tr>
-<tr class="memitem:ab5f4674d1fd8e0681a47648034355720" id="r_ab5f4674d1fd8e0681a47648034355720"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab5f4674d1fd8e0681a47648034355720">on_einzeln_pruefen</a> (self)</td></tr>
+<tr class="memitem:ab5f4674d1fd8e0681a47648034355720" id="r_ab5f4674d1fd8e0681a47648034355720"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ab5f4674d1fd8e0681a47648034355720">on_einzeln_pruefen</a> (self)</td></tr>
 <tr class="memdesc:ab5f4674d1fd8e0681a47648034355720"><td class="mdescLeft">&#160;</td><td class="mdescRight">Startet die Prüfung für eine manuell eingegebene oder ausgewählte Transport-ID.  <br /></td></tr>
-<tr class="memitem:a336ad7f79b365098441e842ba84f1ef7" id="r_a336ad7f79b365098441e842ba84f1ef7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a336ad7f79b365098441e842ba84f1ef7">on_referenz_pruefen</a> (self)</td></tr>
+<tr class="memitem:a336ad7f79b365098441e842ba84f1ef7" id="r_a336ad7f79b365098441e842ba84f1ef7"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a336ad7f79b365098441e842ba84f1ef7">on_referenz_pruefen</a> (self)</td></tr>
 <tr class="memdesc:a336ad7f79b365098441e842ba84f1ef7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Startet die Sammelprüfung für die 20 vorgegebenen Referenz-IDs.  <br /></td></tr>
-<tr class="memitem:ad325c59d24605e7997f91f166ea6b031" id="r_ad325c59d24605e7997f91f166ea6b031"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad325c59d24605e7997f91f166ea6b031">on_alle_db_pruefen</a> (self)</td></tr>
+<tr class="memitem:ad325c59d24605e7997f91f166ea6b031" id="r_ad325c59d24605e7997f91f166ea6b031"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ad325c59d24605e7997f91f166ea6b031">on_alle_db_pruefen</a> (self)</td></tr>
 <tr class="memdesc:ad325c59d24605e7997f91f166ea6b031"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lädt alle Transport-IDs der Firma aus der Datenbank und prüft sie.  <br /></td></tr>
-<tr class="memitem:a1f9f8c6b34349a8cc0fd428533b6d1d5" id="r_a1f9f8c6b34349a8cc0fd428533b6d1d5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1f9f8c6b34349a8cc0fd428533b6d1d5">on_zuruecksetzen</a> (self)</td></tr>
+<tr class="memitem:a1f9f8c6b34349a8cc0fd428533b6d1d5" id="r_a1f9f8c6b34349a8cc0fd428533b6d1d5"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a1f9f8c6b34349a8cc0fd428533b6d1d5">on_zuruecksetzen</a> (self)</td></tr>
 <tr class="memdesc:a1f9f8c6b34349a8cc0fd428533b6d1d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Leert Eingabefeld, Tabelle und Detailansicht.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Öffentliche Attribute</h2></td></tr>
-<tr class="memitem:ab6b536fb138fc835b2c9ce2f0dfe6c2c" id="r_ab6b536fb138fc835b2c9ce2f0dfe6c2c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab6b536fb138fc835b2c9ce2f0dfe6c2c">company_id</a> = None</td></tr>
-<tr class="memitem:a01bf45abb0fc25c609dbb1d993837722" id="r_a01bf45abb0fc25c609dbb1d993837722"><td class="memItemLeft" align="right" valign="top">dict&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a01bf45abb0fc25c609dbb1d993837722">stationen</a> = {}</td></tr>
-<tr class="memitem:adcbcf27d030f178a9d218f7f0b112992" id="r_adcbcf27d030f178a9d218f7f0b112992"><td class="memItemLeft" align="right" valign="top">list&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adcbcf27d030f178a9d218f7f0b112992">db_transport_ids</a> = []</td></tr>
-<tr class="memitem:a174b1ac58afc92d3537999f18c100a85" id="r_a174b1ac58afc92d3537999f18c100a85"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a174b1ac58afc92d3537999f18c100a85">pruefung_laeuft</a> = False</td></tr>
-<tr class="memitem:a5a7c42a3dfe60a0f1a7398ed3419ce1f" id="r_a5a7c42a3dfe60a0f1a7398ed3419ce1f"><td class="memItemLeft" align="right" valign="top">list&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5a7c42a3dfe60a0f1a7398ed3419ce1f">ergebnis_liste</a> = []</td></tr>
-<tr class="memitem:a5acd87f3987ebf913793cabb7a77f0e5" id="r_a5acd87f3987ebf913793cabb7a77f0e5"><td class="memItemLeft" align="right" valign="top">dict&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5acd87f3987ebf913793cabb7a77f0e5">ergebnis_map</a> = {}</td></tr>
-<tr class="memitem:a5c8d3ee907c18a75a78267c05f4b0fc0" id="r_a5c8d3ee907c18a75a78267c05f4b0fc0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5c8d3ee907c18a75a78267c05f4b0fc0">aktuelle_detail_id</a> = None</td></tr>
-<tr class="memitem:a893747ffdb9dbd4c0b5158e82438b945" id="r_a893747ffdb9dbd4c0b5158e82438b945"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a893747ffdb9dbd4c0b5158e82438b945">db_badge</a></td></tr>
-<tr class="memitem:a5042d7d2c3dd47841b3e7e68d1eb0b80" id="r_a5042d7d2c3dd47841b3e7e68d1eb0b80"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5042d7d2c3dd47841b3e7e68d1eb0b80">reconnect_btn</a></td></tr>
-<tr class="memitem:a2f7a9ca6b08de2c6fb3d9e161208baa3" id="r_a2f7a9ca6b08de2c6fb3d9e161208baa3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f7a9ca6b08de2c6fb3d9e161208baa3">theme_switch</a></td></tr>
-<tr class="memitem:abf1c58222d86e6392916c49c105790ca" id="r_abf1c58222d86e6392916c49c105790ca"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf1c58222d86e6392916c49c105790ca">id_entry</a></td></tr>
-<tr class="memitem:ad37c10692af22cb7f0cac0d9151fea68" id="r_ad37c10692af22cb7f0cac0d9151fea68"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad37c10692af22cb7f0cac0d9151fea68">btn_id_auswahl</a></td></tr>
-<tr class="memitem:a7eb25375e16d6a1ee222ad14c2d7bc25" id="r_a7eb25375e16d6a1ee222ad14c2d7bc25"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7eb25375e16d6a1ee222ad14c2d7bc25">btn_einzeln</a></td></tr>
-<tr class="memitem:a1523a9a30710ab8d44dbb8f8f43276a5" id="r_a1523a9a30710ab8d44dbb8f8f43276a5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1523a9a30710ab8d44dbb8f8f43276a5">btn_referenz</a></td></tr>
-<tr class="memitem:a9b15485f762b1b13b542e6cb2cf77eb3" id="r_a9b15485f762b1b13b542e6cb2cf77eb3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b15485f762b1b13b542e6cb2cf77eb3">btn_alle_db</a></td></tr>
-<tr class="memitem:a7a09457bc5c680bea821dec2d7071daf" id="r_a7a09457bc5c680bea821dec2d7071daf"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a09457bc5c680bea821dec2d7071daf">btn_clear</a></td></tr>
-<tr class="memitem:adbae8c0e4d63d25bb62f28f3f02f484f" id="r_adbae8c0e4d63d25bb62f28f3f02f484f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adbae8c0e4d63d25bb62f28f3f02f484f">api_entry</a></td></tr>
-<tr class="memitem:a3def103479b841b480ada8d0e0700858" id="r_a3def103479b841b480ada8d0e0700858"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3def103479b841b480ada8d0e0700858">api_sichtbar</a> = False</td></tr>
-<tr class="memitem:ac6a6879fadcb08f3979b3b67c5b49be3" id="r_ac6a6879fadcb08f3979b3b67c5b49be3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac6a6879fadcb08f3979b3b67c5b49be3">btn_api_toggle</a></td></tr>
-<tr class="memitem:acae32431ee4ea6d62b80b0469b4f8f78" id="r_acae32431ee4ea6d62b80b0469b4f8f78"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acae32431ee4ea6d62b80b0469b4f8f78">filter_selector</a></td></tr>
-<tr class="memitem:a84ffd92df4c3903c9f79e43ce9067556" id="r_a84ffd92df4c3903c9f79e43ce9067556"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84ffd92df4c3903c9f79e43ce9067556">tree</a></td></tr>
-<tr class="memitem:ac614dff848a8ecda82e85ac0d240884d" id="r_ac614dff848a8ecda82e85ac0d240884d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac614dff848a8ecda82e85ac0d240884d">detail_titel</a></td></tr>
-<tr class="memitem:ae505b8c4d4b27528c9f89c83bb29f316" id="r_ae505b8c4d4b27528c9f89c83bb29f316"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae505b8c4d4b27528c9f89c83bb29f316">detail_status_pill</a></td></tr>
-<tr class="memitem:a94d17132f59dd55f5202b999f7850115" id="r_a94d17132f59dd55f5202b999f7850115"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a94d17132f59dd55f5202b999f7850115">detail_meta</a></td></tr>
-<tr class="memitem:a61eb293291b4d3feec88e4bca62814dc" id="r_a61eb293291b4d3feec88e4bca62814dc"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a61eb293291b4d3feec88e4bca62814dc">detail_tabs</a></td></tr>
-<tr class="memitem:a2a5284184a8cf5fbbc86d3f3197a6f91" id="r_a2a5284184a8cf5fbbc86d3f3197a6f91"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2a5284184a8cf5fbbc86d3f3197a6f91">diagramm_frame</a> = self.detail_tabs.add(&quot;Temperaturverlauf&quot;)</td></tr>
-<tr class="memitem:aab2485f0d4ca175bc233d3b6e394b59c" id="r_aab2485f0d4ca175bc233d3b6e394b59c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aab2485f0d4ca175bc233d3b6e394b59c">detail_scroll</a></td></tr>
-<tr class="memitem:a9f542d53d366c9621010b3e1d7057493" id="r_a9f542d53d366c9621010b3e1d7057493"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9f542d53d366c9621010b3e1d7057493">kpi_label</a></td></tr>
-<tr class="memitem:ac970fe5ff5c336954199536af61bac61" id="r_ac970fe5ff5c336954199536af61bac61"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac970fe5ff5c336954199536af61bac61">progressbar</a> = ctk.CTkProgressBar(footer, height=12, progress_color=<a class="el" href="namespacemain.html#a04f10884680faa0cc2db48c0693e49ca">AKZENT_FARBE</a>)</td></tr>
-<tr class="memitem:a5200838278672519f38421a6fa632cc8" id="r_a5200838278672519f38421a6fa632cc8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5200838278672519f38421a6fa632cc8">status_text</a></td></tr>
+<tr class="memitem:ab6b536fb138fc835b2c9ce2f0dfe6c2c" id="r_ab6b536fb138fc835b2c9ce2f0dfe6c2c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ab6b536fb138fc835b2c9ce2f0dfe6c2c">company_id</a> = None</td></tr>
+<tr class="memitem:a01bf45abb0fc25c609dbb1d993837722" id="r_a01bf45abb0fc25c609dbb1d993837722"><td class="memItemLeft">dict&#160;</td><td class="memItemRight"><a class="el" href="#a01bf45abb0fc25c609dbb1d993837722">stationen</a> = {}</td></tr>
+<tr class="memitem:adcbcf27d030f178a9d218f7f0b112992" id="r_adcbcf27d030f178a9d218f7f0b112992"><td class="memItemLeft">list&#160;</td><td class="memItemRight"><a class="el" href="#adcbcf27d030f178a9d218f7f0b112992">db_transport_ids</a> = []</td></tr>
+<tr class="memitem:a174b1ac58afc92d3537999f18c100a85" id="r_a174b1ac58afc92d3537999f18c100a85"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a174b1ac58afc92d3537999f18c100a85">pruefung_laeuft</a> = False</td></tr>
+<tr class="memitem:a5a7c42a3dfe60a0f1a7398ed3419ce1f" id="r_a5a7c42a3dfe60a0f1a7398ed3419ce1f"><td class="memItemLeft">list&#160;</td><td class="memItemRight"><a class="el" href="#a5a7c42a3dfe60a0f1a7398ed3419ce1f">ergebnis_liste</a> = []</td></tr>
+<tr class="memitem:a5acd87f3987ebf913793cabb7a77f0e5" id="r_a5acd87f3987ebf913793cabb7a77f0e5"><td class="memItemLeft">dict&#160;</td><td class="memItemRight"><a class="el" href="#a5acd87f3987ebf913793cabb7a77f0e5">ergebnis_map</a> = {}</td></tr>
+<tr class="memitem:a5c8d3ee907c18a75a78267c05f4b0fc0" id="r_a5c8d3ee907c18a75a78267c05f4b0fc0"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a5c8d3ee907c18a75a78267c05f4b0fc0">aktuelle_detail_id</a> = None</td></tr>
+<tr class="memitem:a893747ffdb9dbd4c0b5158e82438b945" id="r_a893747ffdb9dbd4c0b5158e82438b945"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a893747ffdb9dbd4c0b5158e82438b945">db_badge</a></td></tr>
+<tr class="memitem:a5042d7d2c3dd47841b3e7e68d1eb0b80" id="r_a5042d7d2c3dd47841b3e7e68d1eb0b80"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a5042d7d2c3dd47841b3e7e68d1eb0b80">reconnect_btn</a></td></tr>
+<tr class="memitem:a2f7a9ca6b08de2c6fb3d9e161208baa3" id="r_a2f7a9ca6b08de2c6fb3d9e161208baa3"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2f7a9ca6b08de2c6fb3d9e161208baa3">theme_switch</a></td></tr>
+<tr class="memitem:abf1c58222d86e6392916c49c105790ca" id="r_abf1c58222d86e6392916c49c105790ca"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#abf1c58222d86e6392916c49c105790ca">id_entry</a></td></tr>
+<tr class="memitem:ad37c10692af22cb7f0cac0d9151fea68" id="r_ad37c10692af22cb7f0cac0d9151fea68"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ad37c10692af22cb7f0cac0d9151fea68">btn_id_auswahl</a></td></tr>
+<tr class="memitem:a7eb25375e16d6a1ee222ad14c2d7bc25" id="r_a7eb25375e16d6a1ee222ad14c2d7bc25"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a7eb25375e16d6a1ee222ad14c2d7bc25">btn_einzeln</a></td></tr>
+<tr class="memitem:a1523a9a30710ab8d44dbb8f8f43276a5" id="r_a1523a9a30710ab8d44dbb8f8f43276a5"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a1523a9a30710ab8d44dbb8f8f43276a5">btn_referenz</a></td></tr>
+<tr class="memitem:a9b15485f762b1b13b542e6cb2cf77eb3" id="r_a9b15485f762b1b13b542e6cb2cf77eb3"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a9b15485f762b1b13b542e6cb2cf77eb3">btn_alle_db</a></td></tr>
+<tr class="memitem:a7a09457bc5c680bea821dec2d7071daf" id="r_a7a09457bc5c680bea821dec2d7071daf"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a7a09457bc5c680bea821dec2d7071daf">btn_clear</a></td></tr>
+<tr class="memitem:adbae8c0e4d63d25bb62f28f3f02f484f" id="r_adbae8c0e4d63d25bb62f28f3f02f484f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#adbae8c0e4d63d25bb62f28f3f02f484f">api_entry</a></td></tr>
+<tr class="memitem:a3def103479b841b480ada8d0e0700858" id="r_a3def103479b841b480ada8d0e0700858"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a3def103479b841b480ada8d0e0700858">api_sichtbar</a> = False</td></tr>
+<tr class="memitem:ac6a6879fadcb08f3979b3b67c5b49be3" id="r_ac6a6879fadcb08f3979b3b67c5b49be3"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac6a6879fadcb08f3979b3b67c5b49be3">btn_api_toggle</a></td></tr>
+<tr class="memitem:acae32431ee4ea6d62b80b0469b4f8f78" id="r_acae32431ee4ea6d62b80b0469b4f8f78"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#acae32431ee4ea6d62b80b0469b4f8f78">filter_selector</a></td></tr>
+<tr class="memitem:a84ffd92df4c3903c9f79e43ce9067556" id="r_a84ffd92df4c3903c9f79e43ce9067556"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a84ffd92df4c3903c9f79e43ce9067556">tree</a></td></tr>
+<tr class="memitem:ac614dff848a8ecda82e85ac0d240884d" id="r_ac614dff848a8ecda82e85ac0d240884d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac614dff848a8ecda82e85ac0d240884d">detail_titel</a></td></tr>
+<tr class="memitem:ae505b8c4d4b27528c9f89c83bb29f316" id="r_ae505b8c4d4b27528c9f89c83bb29f316"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ae505b8c4d4b27528c9f89c83bb29f316">detail_status_pill</a></td></tr>
+<tr class="memitem:a94d17132f59dd55f5202b999f7850115" id="r_a94d17132f59dd55f5202b999f7850115"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a94d17132f59dd55f5202b999f7850115">detail_meta</a></td></tr>
+<tr class="memitem:a61eb293291b4d3feec88e4bca62814dc" id="r_a61eb293291b4d3feec88e4bca62814dc"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a61eb293291b4d3feec88e4bca62814dc">detail_tabs</a></td></tr>
+<tr class="memitem:a2a5284184a8cf5fbbc86d3f3197a6f91" id="r_a2a5284184a8cf5fbbc86d3f3197a6f91"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2a5284184a8cf5fbbc86d3f3197a6f91">diagramm_frame</a> = self.detail_tabs.add(&quot;Temperaturverlauf&quot;)</td></tr>
+<tr class="memitem:aab2485f0d4ca175bc233d3b6e394b59c" id="r_aab2485f0d4ca175bc233d3b6e394b59c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aab2485f0d4ca175bc233d3b6e394b59c">detail_scroll</a></td></tr>
+<tr class="memitem:a9f542d53d366c9621010b3e1d7057493" id="r_a9f542d53d366c9621010b3e1d7057493"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a9f542d53d366c9621010b3e1d7057493">kpi_label</a></td></tr>
+<tr class="memitem:ac970fe5ff5c336954199536af61bac61" id="r_ac970fe5ff5c336954199536af61bac61"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac970fe5ff5c336954199536af61bac61">progressbar</a> = ctk.CTkProgressBar(footer, height=12, progress_color=<a class="el" href="namespacemain.html#a04f10884680faa0cc2db48c0693e49ca">AKZENT_FARBE</a>)</td></tr>
+<tr class="memitem:a5200838278672519f38421a6fa632cc8" id="r_a5200838278672519f38421a6fa632cc8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a5200838278672519f38421a6fa632cc8">status_text</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Geschützte Methoden</h2></td></tr>
-<tr class="memitem:ac5f579f0a837dbe8bd2e88f8b51f8072" id="r_ac5f579f0a837dbe8bd2e88f8b51f8072"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac5f579f0a837dbe8bd2e88f8b51f8072">_baue_oberflaeche</a> (self)</td></tr>
+<tr class="memitem:ac5f579f0a837dbe8bd2e88f8b51f8072" id="r_ac5f579f0a837dbe8bd2e88f8b51f8072"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac5f579f0a837dbe8bd2e88f8b51f8072">_baue_oberflaeche</a> (self)</td></tr>
 <tr class="memdesc:ac5f579f0a837dbe8bd2e88f8b51f8072"><td class="mdescLeft">&#160;</td><td class="mdescRight">Erstellt alle Bereiche der Benutzeroberfläche.  <br /></td></tr>
-<tr class="memitem:a9afc2629cb2444dc3177a571aef63243" id="r_a9afc2629cb2444dc3177a571aef63243"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9afc2629cb2444dc3177a571aef63243">_konfiguriere_tabellen_style</a> (self)</td></tr>
+<tr class="memitem:a9afc2629cb2444dc3177a571aef63243" id="r_a9afc2629cb2444dc3177a571aef63243"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a9afc2629cb2444dc3177a571aef63243">_konfiguriere_tabellen_style</a> (self)</td></tr>
 <tr class="memdesc:a9afc2629cb2444dc3177a571aef63243"><td class="mdescLeft">&#160;</td><td class="mdescRight">Passt das Design der ttk.Treeview-Tabelle an Dark- und Light-Mode an.  <br /></td></tr>
-<tr class="memitem:a612a0809cd9394d669a68c6d46eb2e3b" id="r_a612a0809cd9394d669a68c6d46eb2e3b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a612a0809cd9394d669a68c6d46eb2e3b">_wechsle_design</a> (self, modus)</td></tr>
+<tr class="memitem:a612a0809cd9394d669a68c6d46eb2e3b" id="r_a612a0809cd9394d669a68c6d46eb2e3b"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a612a0809cd9394d669a68c6d46eb2e3b">_wechsle_design</a> (self, modus)</td></tr>
 <tr class="memdesc:a612a0809cd9394d669a68c6d46eb2e3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Schaltet zwischen Dark- und Light-Mode um und zeichnet Details neu.  <br /></td></tr>
-<tr class="memitem:acabe432e6637972d5f80e6732c6b56f9" id="r_acabe432e6637972d5f80e6732c6b56f9"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acabe432e6637972d5f80e6732c6b56f9">_toggle_api_sichtbarkeit</a> (self)</td></tr>
+<tr class="memitem:acabe432e6637972d5f80e6732c6b56f9" id="r_acabe432e6637972d5f80e6732c6b56f9"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#acabe432e6637972d5f80e6732c6b56f9">_toggle_api_sichtbarkeit</a> (self)</td></tr>
 <tr class="memdesc:acabe432e6637972d5f80e6732c6b56f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Blendet den eingegebenen API-Key ein oder aus.  <br /></td></tr>
-<tr class="memitem:af967a6008cf3a494bac4032bdd24bb74" id="r_af967a6008cf3a494bac4032bdd24bb74"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af967a6008cf3a494bac4032bdd24bb74">_verbinde_datenbank_async</a> (self)</td></tr>
+<tr class="memitem:af967a6008cf3a494bac4032bdd24bb74" id="r_af967a6008cf3a494bac4032bdd24bb74"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#af967a6008cf3a494bac4032bdd24bb74">_verbinde_datenbank_async</a> (self)</td></tr>
 <tr class="memdesc:af967a6008cf3a494bac4032bdd24bb74"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lädt Hersteller-ID und Stationsstammdaten im Hintergrund.  <br /></td></tr>
-<tr class="memitem:acd9df7bbb4dc0cbb095c5c0e0569946f" id="r_acd9df7bbb4dc0cbb095c5c0e0569946f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd9df7bbb4dc0cbb095c5c0e0569946f">_on_db_verbunden</a> (self, <a class="el" href="#ab6b536fb138fc835b2c9ce2f0dfe6c2c">company_id</a>, <a class="el" href="#a01bf45abb0fc25c609dbb1d993837722">stationen</a>, db_ids=None)</td></tr>
+<tr class="memitem:acd9df7bbb4dc0cbb095c5c0e0569946f" id="r_acd9df7bbb4dc0cbb095c5c0e0569946f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#acd9df7bbb4dc0cbb095c5c0e0569946f">_on_db_verbunden</a> (self, company_id, stationen, db_ids=None)</td></tr>
 <tr class="memdesc:acd9df7bbb4dc0cbb095c5c0e0569946f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callback nach erfolgreicher Datenbankinitialisierung.  <br /></td></tr>
-<tr class="memitem:a6a529d436ea19dfc5facba65f8d7b90c" id="r_a6a529d436ea19dfc5facba65f8d7b90c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a529d436ea19dfc5facba65f8d7b90c">_on_db_fehler</a> (self, fehlermeldung)</td></tr>
+<tr class="memitem:a6a529d436ea19dfc5facba65f8d7b90c" id="r_a6a529d436ea19dfc5facba65f8d7b90c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a6a529d436ea19dfc5facba65f8d7b90c">_on_db_fehler</a> (self, fehlermeldung)</td></tr>
 <tr class="memdesc:a6a529d436ea19dfc5facba65f8d7b90c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callback bei Verbindungsfehler zum Datenbankserver.  <br /></td></tr>
-<tr class="memitem:ace411c37fd948c5d903ca00549e9a913" id="r_ace411c37fd948c5d903ca00549e9a913"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ace411c37fd948c5d903ca00549e9a913">_setze_buttons_aktiv</a> (self, aktiv)</td></tr>
+<tr class="memitem:ace411c37fd948c5d903ca00549e9a913" id="r_ace411c37fd948c5d903ca00549e9a913"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ace411c37fd948c5d903ca00549e9a913">_setze_buttons_aktiv</a> (self, aktiv)</td></tr>
 <tr class="memdesc:ace411c37fd948c5d903ca00549e9a913"><td class="mdescLeft">&#160;</td><td class="mdescRight">Aktiviert oder deaktiviert die Prüf-Buttons während laufender Abfragen.  <br /></td></tr>
-<tr class="memitem:a397507dc0d3c694acae2fc717a80227b" id="r_a397507dc0d3c694acae2fc717a80227b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a397507dc0d3c694acae2fc717a80227b">_starte_prueflauf</a> (self, transport_ids, liste_leeren=True, bereits_gesperrt=False)</td></tr>
+<tr class="memitem:a397507dc0d3c694acae2fc717a80227b" id="r_a397507dc0d3c694acae2fc717a80227b"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a397507dc0d3c694acae2fc717a80227b">_starte_prueflauf</a> (self, transport_ids, liste_leeren=True, bereits_gesperrt=False)</td></tr>
 <tr class="memdesc:a397507dc0d3c694acae2fc717a80227b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Führt die Prüfung für eine Liste von IDs im Hintergrund-Thread aus.  <br /></td></tr>
-<tr class="memitem:a2aa636e869dda04213579d880e29a416" id="r_a2aa636e869dda04213579d880e29a416"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2aa636e869dda04213579d880e29a416">_verarbeite_einzelresultat</a> (self, ergebnis, index, gesamt)</td></tr>
+<tr class="memitem:a2aa636e869dda04213579d880e29a416" id="r_a2aa636e869dda04213579d880e29a416"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2aa636e869dda04213579d880e29a416">_verarbeite_einzelresultat</a> (self, ergebnis, index, gesamt)</td></tr>
 <tr class="memdesc:a2aa636e869dda04213579d880e29a416"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nimmt ein fertiges Teilergebnis entgegen und aktualisiert Tabelle &amp; KPIs.  <br /></td></tr>
-<tr class="memitem:a909401b922573b8192b77c3dde14bf28" id="r_a909401b922573b8192b77c3dde14bf28"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a909401b922573b8192b77c3dde14bf28">_prueflauf_abgeschlossen</a> (self)</td></tr>
+<tr class="memitem:a909401b922573b8192b77c3dde14bf28" id="r_a909401b922573b8192b77c3dde14bf28"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a909401b922573b8192b77c3dde14bf28">_prueflauf_abgeschlossen</a> (self)</td></tr>
 <tr class="memdesc:a909401b922573b8192b77c3dde14bf28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Schließt den Prüflauf ab und gibt die Bedienelemente wieder frei.  <br /></td></tr>
-<tr class="memitem:ad62e3afad865e232ca0b5cd6b9b73dc9" id="r_ad62e3afad865e232ca0b5cd6b9b73dc9"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad62e3afad865e232ca0b5cd6b9b73dc9">_beende_lauf_mit_fehler</a> (self, fehlermeldung)</td></tr>
+<tr class="memitem:ad62e3afad865e232ca0b5cd6b9b73dc9" id="r_ad62e3afad865e232ca0b5cd6b9b73dc9"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ad62e3afad865e232ca0b5cd6b9b73dc9">_beende_lauf_mit_fehler</a> (self, fehlermeldung)</td></tr>
 <tr class="memdesc:ad62e3afad865e232ca0b5cd6b9b73dc9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Setzt den Zustand nach einem unerwarteten Fehler sauber zurück.  <br /></td></tr>
-<tr class="memitem:a6b18e3ca9b7a07e20e17a15f1514f2ee" id="r_a6b18e3ca9b7a07e20e17a15f1514f2ee"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b18e3ca9b7a07e20e17a15f1514f2ee">_aktualisiere_tabelle</a> (self, auswahl_id=None)</td></tr>
+<tr class="memitem:a6b18e3ca9b7a07e20e17a15f1514f2ee" id="r_a6b18e3ca9b7a07e20e17a15f1514f2ee"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a6b18e3ca9b7a07e20e17a15f1514f2ee">_aktualisiere_tabelle</a> (self, auswahl_id=None)</td></tr>
 <tr class="memdesc:a6b18e3ca9b7a07e20e17a15f1514f2ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Befüllt die Übersichtstabelle entsprechend dem aktiven Filter.  <br /></td></tr>
-<tr class="memitem:a14e559ff99d9228408485cb108851371" id="r_a14e559ff99d9228408485cb108851371"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a14e559ff99d9228408485cb108851371">_aktualisiere_kpis</a> (self)</td></tr>
+<tr class="memitem:a14e559ff99d9228408485cb108851371" id="r_a14e559ff99d9228408485cb108851371"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a14e559ff99d9228408485cb108851371">_aktualisiere_kpis</a> (self)</td></tr>
 <tr class="memdesc:a14e559ff99d9228408485cb108851371"><td class="mdescLeft">&#160;</td><td class="mdescRight">Aktualisiert die Zähler in der Fußzeile.  <br /></td></tr>
-<tr class="memitem:a0f48a55bed66335db180156a3a01813d" id="r_a0f48a55bed66335db180156a3a01813d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f48a55bed66335db180156a3a01813d">_on_zeile_ausgewaehlt</a> (self, _event)</td></tr>
+<tr class="memitem:a0f48a55bed66335db180156a3a01813d" id="r_a0f48a55bed66335db180156a3a01813d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a0f48a55bed66335db180156a3a01813d">_on_zeile_ausgewaehlt</a> (self, _event)</td></tr>
 <tr class="memdesc:a0f48a55bed66335db180156a3a01813d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Zeigt beim Anklicken einer Tabellenzeile rechts den Detailbericht an.  <br /></td></tr>
-<tr class="memitem:ac9c91b675831fcbe938d2f49abd7f21e" id="r_ac9c91b675831fcbe938d2f49abd7f21e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac9c91b675831fcbe938d2f49abd7f21e">_leere_detailbereich</a> (self, mit_diagramm_platzhalter=True)</td></tr>
+<tr class="memitem:ac9c91b675831fcbe938d2f49abd7f21e" id="r_ac9c91b675831fcbe938d2f49abd7f21e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac9c91b675831fcbe938d2f49abd7f21e">_leere_detailbereich</a> (self, mit_diagramm_platzhalter=True)</td></tr>
 <tr class="memdesc:ac9c91b675831fcbe938d2f49abd7f21e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entfernt alle bestehenden Karten und optional das Diagramm.  <br /></td></tr>
-<tr class="memitem:a1c87001ce4deef5ea06f98d0099d21d9" id="r_a1c87001ce4deef5ea06f98d0099d21d9"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c87001ce4deef5ea06f98d0099d21d9">_zeige_platzhalter_details</a> (self, ueberschrift, beschreibung, ist_fehler=False)</td></tr>
+<tr class="memitem:a1c87001ce4deef5ea06f98d0099d21d9" id="r_a1c87001ce4deef5ea06f98d0099d21d9"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a1c87001ce4deef5ea06f98d0099d21d9">_zeige_platzhalter_details</a> (self, ueberschrift, beschreibung, ist_fehler=False)</td></tr>
 <tr class="memdesc:a1c87001ce4deef5ea06f98d0099d21d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Zeigt eine Hinweiskarte im leeren oder fehlerhaften Zustand an.  <br /></td></tr>
-<tr class="memitem:a4344e26bd79146dbcb2b5e5acd6a0e67" id="r_a4344e26bd79146dbcb2b5e5acd6a0e67"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4344e26bd79146dbcb2b5e5acd6a0e67">_zeige_temperaturdiagramm</a> (self, ergebnis)</td></tr>
+<tr class="memitem:a4344e26bd79146dbcb2b5e5acd6a0e67" id="r_a4344e26bd79146dbcb2b5e5acd6a0e67"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a4344e26bd79146dbcb2b5e5acd6a0e67">_zeige_temperaturdiagramm</a> (self, ergebnis)</td></tr>
 <tr class="memdesc:a4344e26bd79146dbcb2b5e5acd6a0e67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Zeigt den Temperaturverlauf einer Lieferung passend zum aktiven Design.  <br /></td></tr>
-<tr class="memitem:aa3e544dd48083d3bfa5bbeeb05bd20d2" id="r_aa3e544dd48083d3bfa5bbeeb05bd20d2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3e544dd48083d3bfa5bbeeb05bd20d2">_zeige_detailbericht</a> (self, ergebnis)</td></tr>
+<tr class="memitem:aa3e544dd48083d3bfa5bbeeb05bd20d2" id="r_aa3e544dd48083d3bfa5bbeeb05bd20d2"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa3e544dd48083d3bfa5bbeeb05bd20d2">_zeige_detailbericht</a> (self, ergebnis)</td></tr>
 <tr class="memdesc:aa3e544dd48083d3bfa5bbeeb05bd20d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rendert alle Prüfkriterien eines ausgewählten Transports als kompakte Karten.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-static-methods" class="groupheader"><a id="pro-static-methods" name="pro-static-methods"></a>
 Geschützte, statische Methoden</h2></td></tr>
-<tr class="memitem:ac6df111c79a507a1b364d071ef435260" id="r_ac6df111c79a507a1b364d071ef435260"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac6df111c79a507a1b364d071ef435260">_dunklere_schriftfarbe</a> (status_key)</td></tr>
+<tr class="memitem:ac6df111c79a507a1b364d071ef435260" id="r_ac6df111c79a507a1b364d071ef435260"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ac6df111c79a507a1b364d071ef435260">_dunklere_schriftfarbe</a> (status_key)</td></tr>
 <tr class="memdesc:ac6df111c79a507a1b364d071ef435260"><td class="mdescLeft">&#160;</td><td class="mdescRight">Liefert kontrastreiche Statusfarben für den Light-Mode.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Geschützte Attribute</h2></td></tr>
-<tr class="memitem:af4bce479493c70f4760f48488d97969f" id="r_af4bce479493c70f4760f48488d97969f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af4bce479493c70f4760f48488d97969f">_on_zeile_ausgewaehlt</a></td></tr>
-<tr class="memitem:a7ed9cfc81fa030d463dfcff58443f011" id="r_a7ed9cfc81fa030d463dfcff58443f011"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ed9cfc81fa030d463dfcff58443f011">_prueflauf_abgeschlossen</a></td></tr>
+<tr class="memitem:af4bce479493c70f4760f48488d97969f" id="r_af4bce479493c70f4760f48488d97969f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#af4bce479493c70f4760f48488d97969f">_on_zeile_ausgewaehlt</a></td></tr>
+<tr class="memitem:a7ed9cfc81fa030d463dfcff58443f011" id="r_a7ed9cfc81fa030d463dfcff58443f011"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a7ed9cfc81fa030d463dfcff58443f011">_prueflauf_abgeschlossen</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Ausführliche Beschreibung</h2>
 <div class="textblock"><p>Hauptfenster der grafischen Kühlkettenüberwachung. </p>
@@ -1577,7 +1597,7 @@ Geschützte Attribute</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a href="namespacemain.html">main</a></li><li class="navelem"><a href="classmain_1_1_cool_chain_app.html">CoolChainApp</a></li>
-    <li class="footer">Erzeugt von <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.14.0 </li>
+    <li class="footer">Erzeugt von <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
   </ul>
 </div>
 </body>
