@@ -194,6 +194,8 @@ def hole_temperaturdaten(station_id, startzeit, endzeit=None):
             cursor.execute(abfrage, station_id, startzeit, endzeit)
 
         for row in cursor.fetchall():
+            if row[1] is None:
+                continue
             messwerte.append({
                 "zeitstempel": row[0],
                 "temperatur": float(row[1]),
