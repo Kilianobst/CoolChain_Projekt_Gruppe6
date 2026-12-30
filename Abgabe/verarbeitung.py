@@ -356,6 +356,7 @@ def pruefe_temperatur(bewegungen, stationen, temperaturverlauf=None):
     """! @brief Prüft die 15-Minuten-Temperaturdaten je Station auf +2 °C bis +4 °C.
     @param bewegungen Chronologisch sortierte Bewegungs-Dictionaries.
     @param stationen Dictionary mit Stationsstammdaten.
+    @param temperaturverlauf Optionale Liste zum Sammeln der Messwerte für das Diagramm.
     @return Liste mit Meldungs-Dictionaries.
     """
     meldungen = []
@@ -387,7 +388,7 @@ def pruefe_temperatur(bewegungen, stationen, temperaturverlauf=None):
                 "kriterium": "Temperatur",
                 "fehler": False,
                 "beschreibung": (
-                    f"Temperatur nicht pruefbar bei {station_name}: "
+                    f"Temperatur nicht prüfbar bei {station_name}: "
                     "Keine Temperaturmesswerte vorhanden."
                 )
             })

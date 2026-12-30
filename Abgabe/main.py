@@ -11,7 +11,10 @@ import threading
 import tkinter as tk
 from tkinter import messagebox, ttk
 import customtkinter as ctk
-
+from datetime import timedelta
+from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
+import matplotlib.dates as mdates
+from matplotlib.figure import Figure
 import verarbeitung
 
 HERSTELLER = "Food Solution Hildesheim"
@@ -58,7 +61,7 @@ STATUS_KONFIG = {
     },
     "HINWEIS": {
         "kurz": "HINWEIS",
-        "titel": "Transport noch nicht abgeschlossen",
+        "titel": "Hinweis / nicht vollständig prüfbar",
         "farbe": "#f39c12",
         "badge_bg": "#5c3d0c",
     },
@@ -81,6 +84,7 @@ class IdAuswahlDialog(ctk.CTkToplevel):
     """! @brief Modaler Dialog zur komfortablen Auswahl einer Transport-ID aus einer Übersicht."""
 
     def __init__(self, master, referenz_ids, db_ids, on_auswahl):
+        """! @brief Erstellt das Auswahlfenster mit Suchfeld, Quellen-Umschalter und Tabelle."""
         super().__init__(master)
         self.title("Transport-ID auswählen")
         self.geometry("520x540")
@@ -192,10 +196,12 @@ class IdAuswahlDialog(ctk.CTkToplevel):
         self._befuelle_liste()
 
     def _wechsle_quelle(self, wert):
+        """! @brief Wechselt zwischen den 20 Referenz-IDs und allen geladenen DB-IDs."""
         self.quelle = wert
         self._befuelle_liste()
 
     def _befuelle_liste(self):
+        """! @brief Filtert und aktualisiert die angezeigten Transport-IDs in der Liste."""
         for item in self.tree.get_children():
             self.tree.delete(item)
 
@@ -212,6 +218,7 @@ class IdAuswahlDialog(ctk.CTkToplevel):
             self.info_label.configure(text=f"{len(gefiltert)} ID(s) angezeigt")
 
     def _uebernehmen(self, sofort_pruefen=False):
+        """! @brief Übernimmt die markierte ID und startet optional direkt die Prüfung."""
         auswahl = self.tree.selection()
         if not auswahl:
             messagebox.showinfo("Hinweis", "Bitte zuerst eine Transport-ID in der Liste markieren.", parent=self)
@@ -241,6 +248,7 @@ class CoolChainApp(ctk.CTk):
         self.ergebnis_liste = []
         self.ergebnis_map = {}
 
+        self.aktuelle_detail_id = None
         self._baue_oberflaeche()
         self._konfiguriere_tabellen_style()
         self._verbinde_datenbank_async()
@@ -522,11 +530,12 @@ class CoolChainApp(ctk.CTk):
         self.detail_tabs = ctk.CTkTabview(
             rechts_card,
             corner_radius=8,
-            segmented_button_selected_color=AKZENT_FARBE
+            segmented_button_selected_color=AKZENT_FARBE,
+            segmented_button_selected_hover_color=AKZENT_HOVER,
         )
         self.detail_tabs.grid(
             row=2, column=0, sticky="nsew",
-            padx=14, pady=(0, 14)
+            padx=14, pady=(0, 14),
         )
 
         bericht_tab = self.detail_tabs.add("Prüfbericht")
@@ -539,11 +548,6 @@ class CoolChainApp(ctk.CTk):
         self.detail_scroll = ctk.CTkScrollableFrame(
             bericht_tab, corner_radius=8
         )
-
-        ctk.CTkLabel(
-            self.diagramm_frame,
-            text="Bitte eine Lieferung auswählen."
-        ).pack(pady=30)
         self.detail_scroll.grid(row=0, column=0, sticky="nsew")
         self.detail_scroll.grid_columnconfigure(0, weight=1)
 
@@ -625,9 +629,11 @@ class CoolChainApp(ctk.CTk):
         return farben.get(status_key, "#1a1a1a")
 
     def _wechsle_design(self, modus):
-        """! @brief Schaltet zwischen Dark- und Light-Mode um."""
+        """! @brief Schaltet zwischen Dark- und Light-Mode um und zeichnet Details neu."""
         ctk.set_appearance_mode(modus)
         self._konfiguriere_tabellen_style()
+        if self.aktuelle_detail_id and self.aktuelle_detail_id in self.ergebnis_map:
+            self._zeige_detailbericht(self.ergebnis_map[self.aktuelle_detail_id])
 
     def _toggle_api_sichtbarkeit(self):
         """! @brief Blendet den eingegebenen API-Key ein oder aus."""
@@ -902,22 +908,24 @@ class CoolChainApp(ctk.CTk):
         if tid in self.ergebnis_map:
             self._zeige_detailbericht(self.ergebnis_map[tid])
 
-    def _leere_detailbereich(self):
-        """! @brief Entfernt alle bestehenden Karten aus dem Detailbereich."""
+    def _leere_detailbereich(self, mit_diagramm_platzhalter=True):
+        """! @brief Entfernt alle bestehenden Karten und optional das Diagramm."""
         for widget in self.detail_scroll.winfo_children():
             widget.destroy()
 
         for widget in self.diagramm_frame.winfo_children():
             widget.destroy()
 
-        ctk.CTkLabel(
-            self.diagramm_frame,
-            text="Bitte eine Lieferung auswählen."
-        ).pack(pady=30)
+        if mit_diagramm_platzhalter:
+            ctk.CTkLabel(
+                self.diagramm_frame,
+                text="Bitte eine Lieferung auswählen.",
+            ).pack(pady=30)
 
     def _zeige_platzhalter_details(self, ueberschrift, beschreibung, ist_fehler=False):
         """! @brief Zeigt eine Hinweiskarte im leeren oder fehlerhaften Zustand an."""
         self._leere_detailbereich()
+        self.aktuelle_detail_id = None
         self.detail_titel.configure(text="Detailprüfung")
         self.detail_status_pill.configure(
             text="FEHLER" if ist_fehler else "BEREIT",
@@ -946,14 +954,10 @@ class CoolChainApp(ctk.CTk):
 
 
     def _zeige_temperaturdiagramm(self, ergebnis):
-        """! @brief Zeigt den Temperaturverlauf einer Lieferung."""
-        from matplotlib.figure import Figure
-        from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
-        import matplotlib.dates as mdates
-
+        """! @brief Zeigt den Temperaturverlauf einer Lieferung passend zum aktiven Design."""
         daten = sorted(
             ergebnis.get("temperaturverlauf", []),
-            key=lambda d: d["zeitstempel"]
+            key=lambda d: d["zeitstempel"],
         )
 
         fenster = self.diagramm_frame
@@ -963,102 +967,119 @@ class CoolChainApp(ctk.CTk):
         if not daten:
             ctk.CTkLabel(
                 fenster,
-                text="Keine Temperaturmesswerte vorhanden."
+                text="Keine Temperaturmesswerte vorhanden.",
+                text_color=("gray30", "gray75"),
             ).pack(pady=40)
             return
 
         zeiten = [d["zeitstempel"] for d in daten]
         temperaturen = [d["temperatur"] for d in daten]
 
+        ist_dark = ctk.get_appearance_mode().lower() == "dark"
+        fig_bg = "#242424" if ist_dark else "#dbdbdb"
+        ax_bg = "#292929" if ist_dark else "#ffffff"
+        text_farbe = "#f2f2f2" if ist_dark else "#1a1a1a"
+        spine_farbe = "#555555" if ist_dark else "#b0b0b0"
+        linie_farbe = "#39b8cf" if ist_dark else "#0f766e"
+        ok_farbe = "#2ecc71" if ist_dark else "#1e8449"
+        warn_farbe = "#ff6b6b" if ist_dark else "#c0392b"
+        kalt_farbe = "#60baff" if ist_dark else "#1f6aa5"
+        frost_farbe = "#8bdcff" if ist_dark else "#1f6aa5"
+
+        # Kopfzeile kompakt halten, damit Diagramm und Statistik vollständig Platz finden
         ctk.CTkLabel(
             fenster,
             text="Temperaturverlauf der Lieferung",
-            font=ctk.CTkFont(size=18, weight="bold")
-        ).pack(pady=(20, 5))
+            font=ctk.CTkFont(size=15, weight="bold"),
+            height=20,
+        ).pack(pady=(6, 0))
 
         ctk.CTkLabel(
             fenster,
-            text=f"Transport-ID: {ergebnis['transport_id']}"
-        ).pack(pady=(0, 15))
+            text=f"Transport-ID: {ergebnis['transport_id']}",
+            font=ctk.CTkFont(size=12),
+            text_color=("gray35", "gray70"),
+            height=16,
+        ).pack(pady=(0, 4))
 
-        fig = Figure(figsize=(6, 3.8), dpi=100,
-                     facecolor="#202020")
-        ax = fig.add_subplot(111)
-        ax.set_facecolor("#292929")
-
-        ax.axhspan(2, 4, color="#2ecc71",
-                   alpha=0.18, label="Sollbereich 2-4 °C")
-        ax.axhline(2, color="#2ecc71", linestyle="--")
-        ax.axhline(4, color="#2ecc71", linestyle="--")
-        ax.axhline(0, color="#60baff", linestyle=":",
-                   alpha=0.7)
-
-        ax.plot(zeiten, temperaturen, color="#39b8cf",
-                linewidth=1.5, alpha=0.8)
-
-        for zeit, temp in zip(zeiten, temperaturen):
-            farbe = (
-                "#60baff" if temp < 2 else
-                "#ff6b6b" if temp > 4 else
-                "#2ecc71"
-            )
-            ax.scatter(zeit, temp, color=farbe, s=22,
-                       zorder=4)
-
-            if temp < 0:
-                ax.annotate(
-                    "\u2744",
-                    (zeit, temp),
-                    xytext=(0, 10),
-                    textcoords="offset points",
-                    ha="center",
-                    color="#8bdcff",
-                    fontsize=16,
-                    fontfamily="DejaVu Sans"
-                )
-
-        ax.set_ylabel("Temperatur (\u00b0C)", color="white")
-        ax.set_xlabel("Datum und Uhrzeit", color="white")
-        ax.tick_params(colors="#dddddd")
-        ax.grid(alpha=0.15)
-
-        for spine in ax.spines.values():
-            spine.set_color("#555555")
-
-        ax.xaxis.set_major_formatter(
-            mdates.DateFormatter("%d.%m. %H:%M")
-        )
-        ax.legend(facecolor="#292929", labelcolor="white")
-        fig.autofmt_xdate()
-        fig.tight_layout()
-
-        canvas = FigureCanvasTkAgg(fig, master=fenster)
-        canvas.draw()
-        canvas.get_tk_widget().pack(
-            fill="both", expand=True, padx=20, pady=10
-        )
-
+        # Statistik zuerst unten fixieren, damit der Canvas sie nicht verdrängt
         statistik = (
-            f"Minimum: {min(temperaturen):.1f} \u00b0C"
-            f"     |     Durchschnitt: "
-            f"{sum(temperaturen)/len(temperaturen):.1f} \u00b0C"
-            f"     |     Maximum: {max(temperaturen):.1f} \u00b0C"
-            f"     |     Messwerte: {len(daten)}"
+            f"Min.: {min(temperaturen):.1f} °C"
+            f"   |   Schnitt: {sum(temperaturen) / len(temperaturen):.1f} °C"
+            f"   |   Max.: {max(temperaturen):.1f} °C"
+            f"   |   Messwerte: {len(daten)}"
         )
-
         ctk.CTkLabel(
             fenster,
             text=statistik,
-            font=ctk.CTkFont(size=16, weight="bold")
-        ).pack(pady=15)
+            font=ctk.CTkFont(size=12, weight="bold"),
+            height=20,
+        ).pack(side="bottom", fill="x", pady=(2, 6))
 
+        fig = Figure(figsize=(6, 3.0), dpi=100, facecolor=fig_bg)
+        ax = fig.add_subplot(111)
+        ax.set_facecolor(ax_bg)
 
+        ax.axhspan(2, 4, color=ok_farbe, alpha=0.18, label="Sollbereich 2–4 °C")
+        ax.axhline(2, color=ok_farbe, linestyle="--", linewidth=1.0)
+        ax.axhline(4, color=ok_farbe, linestyle="--", linewidth=1.0)
+        ax.axhline(0, color=kalt_farbe, linestyle=":", linewidth=1.0, alpha=0.8, label="Frostgrenze 0 °C")
+
+        ax.plot(zeiten, temperaturen, color=linie_farbe, linewidth=1.4, alpha=0.85)
+
+        letzte_frostmarke = None
+        for zeit, temp in zip(zeiten, temperaturen):
+            farbe = (
+                kalt_farbe if temp < 2 else
+                warn_farbe if temp > 4 else
+                ok_farbe
+            )
+            ax.scatter(zeit, temp, color=farbe, s=20, zorder=4)
+
+            # Schneeflocken nur mit zeitlichem Abstand zeichnen, damit sie sich nicht überlagern
+            if temp < 0 and (letzte_frostmarke is None or (zeit - letzte_frostmarke) >= timedelta(hours=3)):
+                ax.annotate(
+                    "\u2744",
+                    (zeit, temp),
+                    xytext=(0, 8),
+                    textcoords="offset points",
+                    ha="center",
+                    color=frost_farbe,
+                    fontsize=12,
+                    fontfamily="DejaVu Sans",
+                )
+                letzte_frostmarke = zeit
+
+        ax.set_ylabel("Temperatur (°C)", color=text_farbe, fontsize=9)
+        ax.set_xlabel("Datum und Uhrzeit", color=text_farbe, fontsize=9)
+        ax.tick_params(colors=text_farbe, labelsize=8)
+        ax.grid(color=text_farbe, alpha=0.12)
+
+        for spine in ax.spines.values():
+            spine.set_color(spine_farbe)
+
+        ax.xaxis.set_major_formatter(mdates.DateFormatter("%d.%m. %H:%M"))
+        ax.legend(
+            facecolor=ax_bg,
+            edgecolor=spine_farbe,
+            labelcolor=text_farbe,
+            fontsize=8,
+            loc="best",
+            ncol=2,
+        )
+        fig.autofmt_xdate(rotation=25)
+        fig.tight_layout(pad=0.9)
+
+        canvas = FigureCanvasTkAgg(fig, master=fenster)
+        canvas.draw()
+        canvas.get_tk_widget().pack(fill="both", expand=True, padx=10, pady=(0, 2))
 
     def _zeige_detailbericht(self, ergebnis):
-        """! @brief Rendert alle Prüfkriterien eines ausgewählten Transports als Karten."""
-        self._leere_detailbereich()
+        """! @brief Rendert alle Prüfkriterien eines ausgewählten Transports als kompakte Karten."""
+        self._leere_detailbereich(mit_diagramm_platzhalter=False)
 
         tid = ergebnis["transport_id"]
+        self.aktuelle_detail_id = tid
         status = ergebnis["gesamtstatus"]
         cfg = STATUS_KONFIG.get(status, STATUS_KONFIG["PRÜFFEHLER"])
 
@@ -1075,6 +1096,8 @@ class CoolChainApp(ctk.CTk):
         )
 
         self._zeige_temperaturdiagramm(ergebnis)
+        hat_temp_daten = bool(ergebnis.get("temperaturverlauf"))
+        ist_dark = ctk.get_appearance_mode().lower() == "dark"
 
         for row_idx, block in enumerate(ergebnis["pruefungen"]):
             kriterium = block["kriterium"]
@@ -1083,39 +1106,37 @@ class CoolChainApp(ctk.CTk):
 
             if tech_err:
                 icon = "✖"
-                akzent = "#e056fd"
+                akzent = "#e056fd" if ist_dark else "#8e44ad"
                 zeilen = [f"Technischer Fehler: {tech_err}"]
             elif not meldungen:
                 icon = "✔"
-                akzent = "#2ecc71"
+                akzent = "#2ecc71" if ist_dark else "#1e8449"
                 zeilen = ["Alle Vorgaben für dieses Kriterium wurden eingehalten."]
             else:
                 hat_verstoss = any(m["fehler"] for m in meldungen)
                 icon = "✖" if hat_verstoss else "⚠"
-                akzent = "#ff6b6b" if hat_verstoss else "#f39c12"
+                if hat_verstoss:
+                    akzent = "#ff6b6b" if ist_dark else "#c0392b"
+                else:
+                    akzent = "#f39c12" if ist_dark else "#b9770e"
                 zeilen = [f"• {m['beschreibung']}" for m in meldungen]
 
             karte = ctk.CTkFrame(self.detail_scroll, corner_radius=8)
-            karte.grid(row=row_idx, column=0, sticky="ew", padx=6, pady=6)
+            karte.grid(row=row_idx, column=0, sticky="ew", padx=6, pady=4)
             karte.grid_columnconfigure(1, weight=1)
 
-            if kriterium.startswith("Temperatur"):
-                ctk.CTkButton(
-                    karte,
-                    text="Temperaturverlauf anzeigen",
-                    fg_color="#168b91",
-                    hover_color="#116b70",
-                    height=36,
-                    font=ctk.CTkFont(size=13, weight="bold"),
-                    command=lambda: self.detail_tabs.set("Temperaturverlauf")
-                ).grid(
-                    row=2, column=1, sticky="ew",
-                    padx=(0, 12), pady=(5, 12)
-                )
+            zeige_button = kriterium.startswith("Temperatur") and hat_temp_daten
 
-
-            streifen = ctk.CTkFrame(karte, width=6, corner_radius=3, fg_color=akzent)
-            streifen.grid(row=0, column=0, rowspan=2, sticky="ns", padx=(8, 10), pady=8)
+            # height=10 überschreibt die 200-px-Standardhöhe von CTkFrame
+            streifen = ctk.CTkFrame(karte, width=5, height=10, corner_radius=3, fg_color=akzent)
+            streifen.grid(
+                row=0,
+                column=0,
+                rowspan=3 if zeige_button else 2,
+                sticky="ns",
+                padx=(8, 10),
+                pady=6,
+            )
 
             ctk.CTkLabel(
                 karte,
@@ -1123,7 +1144,8 @@ class CoolChainApp(ctk.CTk):
                 font=ctk.CTkFont(size=14, weight="bold"),
                 text_color=akzent,
                 anchor="w",
-            ).grid(row=0, column=1, sticky="ew", padx=(0, 12), pady=(10, 2))
+                height=18,
+            ).grid(row=0, column=1, sticky="ew", padx=(0, 12), pady=(6, 1))
 
             ctk.CTkLabel(
                 karte,
@@ -1132,7 +1154,22 @@ class CoolChainApp(ctk.CTk):
                 justify="left",
                 anchor="w",
                 wraplength=540,
-            ).grid(row=1, column=1, sticky="ew", padx=(0, 12), pady=(0, 10))
+                height=16,
+            ).grid(row=1, column=1, sticky="ew", padx=(0, 12), pady=(0, 6))
+
+            if zeige_button:
+                ctk.CTkButton(
+                    karte,
+                    text="Temperaturverlauf anzeigen",
+                    fg_color=AKZENT_FARBE,
+                    hover_color=AKZENT_HOVER,
+                    height=30,
+                    font=ctk.CTkFont(size=12, weight="bold"),
+                    command=lambda: self.detail_tabs.set("Temperaturverlauf"),
+                ).grid(
+                    row=2, column=1, sticky="ew",
+                    padx=(0, 12), pady=(0, 8),
+                )
 
 
 def main():
