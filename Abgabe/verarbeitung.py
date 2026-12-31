@@ -1,3 +1,19 @@
+# ============================================================
+# Projekt: IoT-Kühlkettenüberwachung - Gruppe 6
+# Schule:  BZTG Oldenburg
+# Klasse:  ETS25
+#
+# Autoren:
+#   Kilian Obst
+#   Kai Meiners
+#   Simon Tegeler
+#
+# Version: 3.0
+# Stand:   30.12.2026
+#
+# Beschreibung:
+# Prüflogik für Stimmigkeit, Übergabezeiten (inkl. Wetter-API), Dauer und Temperatur.
+# ============================================================
 """!
 @file verarbeitung.py
 @brief Zentrale Verarbeitungs- und Prüflogik der Kühlkettenüberwachung.
