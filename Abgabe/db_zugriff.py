@@ -1,3 +1,19 @@
+# ============================================================
+# Projekt: IoT-Kühlkettenüberwachung - Gruppe 6
+# Schule:  BZTG Oldenburg
+# Klasse:  ETS25
+#
+# Autoren:
+#   Kilian Obst
+#   Kai Meiners
+#   Simon Tegeler
+#
+# Version: 3.0
+# Stand:   31.12.2026
+#
+# Beschreibung:
+#SQL-Datenbankzugriff, AES-Entschlüsselung und Datenabruf.
+# ============================================================
 """!
 @file db_zugriff.py
 @brief Zentrale Schnittstelle für den Zugriff auf die SQL-Lieferkettendatenbank.
