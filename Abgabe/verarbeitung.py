@@ -14,6 +14,7 @@
 # Beschreibung:
 # Prüflogik für Stimmigkeit, Übergabezeiten (inkl. Wetter-API), Dauer und Temperatur.
 # ============================================================
+
 """!
 @file verarbeitung.py
 @brief Zentrale Verarbeitungs- und Prüflogik der Kühlkettenüberwachung.
