@@ -1,0 +1,5 @@
+pyodbc
+pycryptodome
+requests
+customtkinter
+matplotlib
