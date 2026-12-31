@@ -14,6 +14,7 @@
 # Beschreibung:
 # SQL-Datenbankzugriff, AES-Entschlüsselung und Datenabruf.
 # ============================================================
+
 """!
 @file db_zugriff.py
 @brief Zentrale Schnittstelle für den Zugriff auf die SQL-Lieferkettendatenbank.
