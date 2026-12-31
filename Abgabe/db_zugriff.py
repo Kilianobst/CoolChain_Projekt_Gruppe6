@@ -12,7 +12,7 @@
 # Stand:   31.12.2026
 #
 # Beschreibung:
-#SQL-Datenbankzugriff, AES-Entschlüsselung und Datenabruf.
+# SQL-Datenbankzugriff, AES-Entschlüsselung und Datenabruf.
 # ============================================================
 """!
 @file db_zugriff.py
